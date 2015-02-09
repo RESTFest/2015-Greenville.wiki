@@ -2,7 +2,7 @@
 <div id="ddcol_0" class="contentcol page-3 col_main">
 	<div id="dditem_126" class="item html 27">
 		<a id="ddlink_126"></a>
-		<h3 class="ddheader">Thursday - Hypermedia Hack Day</h3>
+		<h3 class="ddheader">Thursday - Hack Day</h3>
 
 
 <table style="width: 95%;" border="0">
@@ -15,9 +15,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30AM-Noon</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
-<p><strong>Hypermedia API Bake Off!</strong></p>
-<p><em>Attendees will bring their best Hypermedia API skills and group-up (or  "cook" solo) to present their best variation on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Hack%20Day">a Todo list spec current in progress on the wiki</a>
-.</em></p>
+<p></p>
 </td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
@@ -29,8 +27,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:00-5PM</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
-<p><strong>Hypermedia API Bake Off!</strong></p>
-<p><em>Attendees will bring their best Hypermedia API skills and group-up (or "cook" solo) to present their best variation on <a href="https://github.com/RESTFest/2014-Greenville/wiki/Hack%20Day">a Todo list spec current in progress on the wiki</a>.</em></p>
+<p></p>
 </td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>

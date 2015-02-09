@@ -76,14 +76,9 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">
 <div>
 
-<ul><li>Hypermedia with Transit <a href="https://github.com/RESTFest/2014-Greenville/wiki/Larry-Staton-Jr">(Larry Staton Jr.)</a></li>
-<li><b><a href="https://github.com/RESTFest/2014-Greenville/wiki/lindybrandon">Lorinda Brandon</b> - The evolution of API Strategy: managing change without disruption</li>
-<li><b>Luke Stokes</b> - Where to Hide the Complexity?</li>
-<li><b><a href="http://kapoq.com">Dave Nolan</b> - Falling into the pit of success</li>
-<li><b>Tom Brooke</b> - Data Privacy and Consent Receipt</li>
-<li><strike><a href="https://github.com/RESTFest/2014-Greenville/wiki/Doug-Cone">Doug Cone</a> - RESTful Home Automation</strike></li>
-<li><b>Josh Wingstrom</b> - Hypermedia Clients and Protocols</li>
-<li><b>Alan Laidlaw</b> - Why we dont get hypermedia</li>
+<ul><li>Person</li>
+<li>Person</li>
+</ul>
 </div>
 </td>
 </tr>
@@ -97,22 +92,15 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part II</strong> (about 7)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br />
 <div>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Steve-Brownlee">Steve Brownlee</a></b> - Mountaintop Removal
-</div>
-<strong>Todd Fredrich</strong> - HyperExpress
-<div>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Todd-Grooms">Todd Grooms</a></b> - SirenKit for iOS
 </div>
 <div>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Manoj-Agarwal">Manoj Agarwal</a></b> - Enabling CORS (Cross-Origin Resource Sharing) for a REST API
 </div>
 <div>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/mark-foster">Mark Foster</a></b> - A few thoughts on API constraints
 </div>
 <div>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/eric-oestrich">Eric Oestrich</a></b> - Showing off RspecApiDocumentation
 </div>
-<div><b>Rob Zazueta</b> - Descriptor Languages and the Real Promised Land of Hypermedia<br /></div>
+<div>
+</div>
 </td>
 </tr>
 <tr>
@@ -123,7 +111,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">6:30 PM</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><em>Coffee Bar opens!</em><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><img src="http://www.restfest.org/media/photos/5afc9b2b-7b88-1d14-e14d-9eadb8681444.png" alt="MuleSoft"/><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">&#160;</td>
@@ -133,20 +121,19 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">6:30-7:00</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Additional Check-in Time</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten"></a></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">7:00-7:30</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Opening Remarks</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2013-greenville/wiki/Brian%20Sletten"></a></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">7:30-8:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
-<p><strong>Keynote - <a href="/keynote">HTTP: The Good Parts<br /></a></strong></p>
-<p>REST demands we think about resources, representations, and rich  interactions; however, it's easy to forget the substrate upon which our  beautiful hypermedia APIs "rest". HTTP has lots of interesting and  powerful ways to enhance interaction and efficiency that most  applications leave untapped because they focus so much on the act of  processing a request, rather than the properties of the resource being  requested. Let's look more closely at those HTTP features and then see  how you can tap into them more declaratively with <a href="https://github.com/basho/webmachine/wiki/Overview" target="_blank">Webmachine</a>.</p>
+
 </td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="/speakers">Sean Cribbs</a></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">8:30-????</td>
@@ -200,14 +187,13 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:45-10:45</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Morning FiveInFive Talks</strong> (about 6)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
-IPFS - The Permanent Web <a href="https://github.com/RESTFest/2014-Greenville/wiki/Joel-Clermont">(Joel Clermont)</a><br />
-What is the IETF, how does it work, and why should I care? (Darrel Miller) <br/>
-RESTful Search API, requirements and approaches <a href="https://github.com/RESTFest/2014-Greenville/wiki/Phil-Marsteau">(Phil Marsteau)</a><br/>
-vnd.error format - then and now <a href="https://github.com/RESTFest/2014-Greenville/wiki/Ben-Longden">(Ben Longden)</a><br/>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Michael-Ottoson">Michael Ottoson</a></b>
- It will be a surprise - esp. to me<br/>
-<a href="https://github.com/RESTFest/2014-Greenville/wiki/Shelby-Switzer">Shelby Switzer</a>: Language lesson and a rant about education <br />
-Retrofitting an existing platform <a href="https://github.com/RESTFest/2014-Greenville/wiki/Cameron-Esdaile">(Cameron Esdaile)</a></td>
+<br />
+<br/>
+<br/>
+<br/>
+<br/>
+<br />
+</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:45-11:00</td>
@@ -219,13 +205,12 @@ Retrofitting an existing platform <a href="https://github.com/RESTFest/2014-Gree
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>More FiveInFive Talks</strong> (about 5)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 <div>
-<b>[[Patrick Mueller]]</b> - <a href="http://pmuellr.github.io/slides/2014/09-server-sent-events/">Server-Sent Events - another weird HTTP thang</a><br/>
-<b>[[Matthew Dobson]]</b> - Documenting Hypermedia and corresponding state machines.<br/>
-<b>[[Dane King]]</b> - Putting the Design back into TDD.<br/>
-<b>[[Ryan McAllen]]</b> - Fight to Win: Know your Enemy.<br />
-<strong>[[John Wheeler]]</strong> - Data for the <em>REST</em> of us.<br />
+<br/>
+<br/>
+<br/>
+<br />
+<br />
 </div>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/court-brown">Court Brown</a></b> - What are the biggest pit falls of REST?<br />
 </td>
 </tr>
 <tr>
@@ -251,20 +236,15 @@ Retrofitting an existing platform <a href="https://github.com/RESTFest/2014-Gree
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-3:30</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">David Heath<br/>
+<br/>
  <div>
-<strong>[[Lukas Linhart]]</strong> - MIA<br />
- <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Francois-Boudreault">Francois Boudreault</a></b>
- Some History (Since I'm old enough to talk about history)<br/>
- <b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Ted-Epstein">Ted Epstein - </a></b><br/>
- D-Factors: How strong is your data contract?
-  <br><b><a href="https://github.com/RESTFest/2014-Greenville/wiki/AdamMagaluk">Adam Magaluk</a></b> - Electrons to APIs<br/>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/FrancoisCollins">Francois Collins</a></b>
- I'll think of something... I hope<br/>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Jason-Harmon">Jason Harmon</a></b>
- Scaling API Design<br/>
-<b><a href="https://github.com/RESTFest/2014-Greenville/wiki/Sean-Cribbs">Sean Cribbs</a></b>
- Niggling Conneg<br/>
+<br />
+</b>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
  </div>
 </td>
 </tr>

@@ -63,7 +63,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">12:00-1:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Lunch<strong>&#160;</strong><strong><br /></strong></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><img src="http://www.restfest.org/media/photos/608b8a13-2dd6-8344-dd53-295486fba321.png" alt="Basho"/>&#160;</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">1:00-2:00<br /></td>
@@ -216,7 +216,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:00-1:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><img style="display: block; margin-left: auto; margin-right: auto;" src="http://www.restfest.org/media/photos/3613b003-98d3-7454-b5c0-c0e29fe8248f.png" alt="modelsolv"/>&#160;</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
@@ -278,7 +278,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
 <p style="text-align: left;"><strong>After Party<br /></strong></p>
 </td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;<a href="http://smartbear.com/"><img style="display: block; margin-left: auto; margin-right: auto;" src="http://www.restfest.org/media/photos/f67d21fd-9743-7f54-3149-c37a39c464f6.png" alt="SmartBear"/></a></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 </tbody>
 </table>

@@ -22,7 +22,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>&#160;</strong><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong><img src="http://www.restfest.org/media/photos/e4e7cae4-b4ac-ee54-f553-d8dc5c417ffe.png" alt="Mozilla" /></strong></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong></strong></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:00-5PM</td>

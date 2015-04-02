@@ -19,13 +19,13 @@
 <h3>Proposed Talks</h3>
 <table>
   <tr>
-    <th valign="top">Title</th>
+    <th valign="top">RADL (RESTful API Description Language)</th>
     <th valign="top" align="left"></th>
   </tr>
   <tr>
     <th valign="top">Level</th>
     <td valign="top">
-(<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In-Five">Five-In-Five</a>) 
+(<a href="Extended-Talk">Extended Talk</a>) 
     </td>
   </tr>
   <tr>
@@ -42,28 +42,5 @@
     <th valign="top">Slides</th>
     <td valign="top">
    </td>
-  </tr>
-</table>
-<!--
-<table>
-  <tr>
-    <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
-  </tr>
-  <tr>
-    <th valign="top">Level</th>
-    <td valign="top"></td>
-  </tr>
-  <tr>
-    <th valign="top">Abstract</th>
-    <td valign="top"></td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top"></td>
-  </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top"></td>
   </tr>
 </table>

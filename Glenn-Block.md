@@ -4,8 +4,8 @@
      <img src="https://avatars2.githubusercontent.com/u/141124?v=3&s=460" />
     </td>
     <td valign="top">
-      <p>Developer advocate at 
-<a href="http://www.runscope.com/" title="Runscope">Runscope</a>
+      <p>Dev Platform at 
+<a href="http://www.splunk.com/" title="Splunk">Splunk</a>
 </p>
     </td>
     <td valign="top">

@@ -37,7 +37,7 @@ Building an API for handling massive amounts of data
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-How can you build an API for managing big data? I’ll discuss the practical aspects of building an API for big data, including design aspects, architectural decisions, technology selection, potential hurdles and ways to navigate them. I’ll also discuss my firsthand experience building our Splunk API that is used to manage massive data workloads. 
+How can you build an API for managing big data? I’ll discuss the practical aspects of building an API for big data, from what is sent across the wire, to how to build a backend that is secure and can scale. I’ll do this in the context of my firsthand experience building our Splunk API which is used to manage some of the largest realtime data workloads. 
     </td>
   </tr>
   <tr>

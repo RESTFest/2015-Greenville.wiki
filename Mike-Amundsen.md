@@ -4,8 +4,7 @@
      <img src="http://amundsen.com/images/mca-photos/mca-icon-d.jpg" />
     </td>
     <td valign="top">
-      <p>As API Architect at 
-<a href="http://layer7tech.com/" title="CA ? Layer 7 Technologies">CA / Layer 7 Technologies</a>, Mike Amundsen is Director of API Architecture and part of CA's <a href="htpp://apiacademy.co" title="API Academy">API Academy</a>. He is responsible for working with companies to provide insight into how best to capitalize on the myriad opportunities APIs present to both consumers and the enterprise.
+      <p>Mike Amundsen is Director of API Architecture for <a href="http://layer7tech.com/" title="CA / Layer 7 Technologies">CA / Layer 7 Technologies</a>, and part of CA's <a href="htpp://apiacademy.co" title="API Academy">API Academy</a>. He is responsible for working with companies to provide insight into how best to capitalize on the myriad opportunities APIs present to both consumers and the enterprise.
 </p>
     </td>
     <td valign="top">
@@ -21,15 +20,15 @@
   <tr>
 </table>
 
-#### HackDay Project
-Source Code for my ToDo Server that supports both Cj and HAL+JSON is [here](https://github.com/mamund/restfest2014-bakeoff)
+#### HackDay Project Idea
+Scavenger Hunt Distributed System (more to come)
 
 <h3>Proposed Talks</h3>
-<a name="rest"></a> 
+<a name="three-pillars"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Is there a sufficiently stable definition of REST?</th>
+    <th valign="top" align="left">Three Pillars of Hypermedia Clients</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -39,46 +38,25 @@ Source Code for my ToDo Server that supports both Cj and HAL+JSON is [here](http
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-      This question was posed on the APPS-DISCUSS list recently. 
-      I think it's a good question. While some would simply answer "No", I think we can do better.
-      REST is a style, not a spec but I think it can still be defined sufficiently. And a stable
-      definition could go a long way toward helping everyone understand each other just a bit better.
-      </p>
-      <p>
-      I think a useful definition will incorporate bits of Fielding's dissertation plus some of his 
-      commentary and blog postings, all within a framework similar to that used to define other 
-      styles such as "Impressionism", "Swedish Modern", and "Gothic."
-      </p>
-      <p>
-      Let's see if we can come up with something useful at RESTFest!
+Actually <i>implementing</i> a hypermedia clients means taking care of three fundamental things: 1) late-binding addresses(URLs), 2) late-binding arguments (FORMs), and late-binding workflow (LINKs). Some formats make this easy, some make it hard. Let's see what it takes for a media type to support the <b>Three Pillars of Hypermedia Clients</b>.
       </p>
     </td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
-      <ul>
-        <li><a href="http://www.ietf.org/mail-archive/web/apps-discuss/current/msg12970.html">Is there a sufficiently stable definition of REST?</a> (APPS-DISCUSS Thread)</li>
-        <li><a href="http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm">Architectural Styles and
-the Design of Network-based Software Architectures</a> (Fielding's Disseration)</li>
-        <li><a href="http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven">REST APIs must be hypertext-driven</a> (Fielding blog post)</li>
-        <li><a href="http://en.wikipedia.org/wiki/Representational_state_transfer">REST</a> (Wikipedia)</li>
-        <li><a href="http://en.wikipedia.org/wiki/Impressionism">Impressionism</a> (Wikipedia)</li>
-        <li><a href="http://www.rfc-editor.org/rfc/rfc3233.txt">Defining the IETF</a> (an example)</li>
-        <li><a href="REST-Definitions"><b>Add Your REST Definition HERE</b></a></li>
-      </ul>
     </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top">TBA</td>
   </tr>
 </table>
-<a name="future-apis"></a> 
+<a name="live-coding"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Creating the APIs of the Future</th>
+    <th valign="top" align="left">Live-Code a Hypermedia Client in 30 minutes</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -87,9 +65,7 @@ the Design of Network-based Software Architectures</a> (Fielding's Disseration)<
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      Change in inevitable. If your API will last a long time you need to handle change. APIs that can't handle
-      change - that are static - are basically "dead." This talk covers suggestions on how you can handle changes
-      over time using designs for messages on the wire as well as patterns for code on both the client and the server. 
+How hard is it to code a fully-functional hypermedia client? Can it be done live in less than 30 mins? Let's find out.
     </td>
   </tr>
   <tr>
@@ -103,7 +79,7 @@ the Design of Network-based Software Architectures</a> (Fielding's Disseration)<
   <tr>
     <th valign="top">Slides</th>
     <td valign="top">
-    <a href="http://g.mamund.com/restfest-2014-talk">Slides</a>
+    TBA
     </td>
   </tr>
 </table>

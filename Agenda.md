@@ -131,7 +131,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">7:30-8:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
-
+ <b>KYENOTE</b>
 </td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
 </tr>

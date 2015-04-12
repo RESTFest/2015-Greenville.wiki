@@ -52,6 +52,32 @@ Actually <i>implementing</i> a hypermedia clients means taking care of three fun
     <td valign="top">TBA</td>
   </tr>
 </table>
+
+<a name="conway-laws"></a>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Conway's Four Laws</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">Many of us have heard of "<a href="http://en.wikipedia.org/wiki/Conway%27s_law">Conway's Law</a>" (from a 1968 <a href="http://www.melconway.com/Home/Committees_Paper.html">paper</a>) that your organization structure determines your software structure. But did you know that <a href="http://en.wikipedia.org/wiki/Melvin_Conway">Mel Conway</a> identified more than one "Law" in that paper? This talk will highlight four of them -- all important to understanding how you can successfully create and maintain software over time.</td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top"></td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">tba</td>
+  </tr>
+</table>
+
+
 <a name="live-coding"></a> 
 <table>
   <tr>

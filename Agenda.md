@@ -131,9 +131,9 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">7:30-8:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
- <b>KYENOTE</b>
+ <b>KEYNOTE</b>
 </td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">TBA</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">8:30-????</td>

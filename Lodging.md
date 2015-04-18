@@ -28,6 +28,11 @@ If/when we know we have a discount or preferred hotel, we'll post it here.
       <td>2015-09-16 (Wed)</td>
       <td>2015-09-20 (Sun)</td>
     </tr>
-
+    <tr>
+      <td><a href="Arnaud-Lauret">Arnaud Lauret</a></td>
+      <td>Holiday Inn Express & Suites Greeenville Downtown</td>
+      <td>2015-09-16 (Wed)</td>
+      <td>2015-09-20 (Sun)</td>
+    </tr>
   </tbody>
 </table>

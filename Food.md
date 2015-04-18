@@ -11,6 +11,7 @@ Here are some ideas to sate our physical thirst (not just for knowledge) and cur
 
 ###Beverages (available throught all days)###
  * coffee
+ * tea
  * bottled water
  * juice
  * soft drinks

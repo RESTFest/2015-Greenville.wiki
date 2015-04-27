@@ -35,6 +35,7 @@
      * [Talk Day Saturday](wiki/Talks)
      * [Closing Celebration](wiki/Closing-Celebration)
  * [Travel](wiki/Travel)
+   * [Airports](wiki/airports)
    * [Lodging](wiki/Lodging)
    * [Food](wiki/Food)
    * [Drinks/Dining Out](wiki/Drinks-Dining-Out)

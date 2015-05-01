@@ -4,8 +4,7 @@
      <img src="" />
     </td>
     <td valign="top">
-      <p>Ronnie Mitra is...
-</p>
+      <p>Ronnie Mitra is the Director of Design at CA's API Academy.  He often wears colourful shoes.</p>
     </td>
     <td valign="top">
       <ul>

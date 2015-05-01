@@ -9,3 +9,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Jonathan Robie](Jonathan-Robie)
  1. [Arnaud Lauret](Arnaud-Lauret)
  1. [Glenn Block](Glenn-Block)
+ 1. [Ronnie Mitra](Ronnie-Mitra)

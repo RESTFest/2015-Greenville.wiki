@@ -1,4 +1,4 @@
-Software Engineer focusing on API design, development, and evangelism at [Notion](http://getnotion.com). Doer at [CodeForDenver](http://codefordenver.org), Celtic linguist, and falafel enthusiast.
+Software engineer focusing on API design, development, and evangelism at [Notion](http://getnotion.com). Doer at [CodeForDenver](http://codefordenver.org), Celtic linguist, and falafel enthusiast.
 
 Twitter: [@switzerly](https://twitter.com/switzerly)
 

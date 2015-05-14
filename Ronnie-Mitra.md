@@ -36,7 +36,7 @@
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">http://www.amazon.co.uk/Universal-Principles-Design-Usability-Perception/dp/1592530079
+    <td valign="top"><a href="http://stuffcreators.com/upod/">Universal Principles of Design</a>
     </td>
   </tr>
   <tr>

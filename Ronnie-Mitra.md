@@ -10,7 +10,7 @@
       <ul>
         <li><a href="http://twitter.com/mitraman">@mitraman</a></li>
         <li><a href="http://github.com/mitraman">github.com/mitraman</a></li>
-        <li><a href="mailto:ronnie.mitra-AT-gmail-DOT-COM">ronnie.mitra-AT-yahoo-DOT-com</a></li>
+        <li><a href="mailto:ronnie.mitra-AT-gmail-DOT-COM">ronnie.mitra@gmail.com</a></li>
       </ul>    
     </td>
   <tr>
@@ -30,7 +30,7 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p>The flexibility-usability tradeoff is identified as a principle that applies to all design in the book Universal Principles of Design (Butler, Holden, Lidwell).  It is highly applicable to APIs and in this talk I will cover examples of its application.
+      <p>In the book Universal Principles of Design (Butler, Holden, Lidwell), The flexibility-usability tradeoff is identified as a principle that applies to all design.  It is highly applicable to API design and in this talk I will cover examples of its application.
       </p>
     </td>
   </tr>

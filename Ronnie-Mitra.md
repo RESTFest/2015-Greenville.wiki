@@ -4,7 +4,7 @@
      <img src="" />
     </td>
     <td valign="top">
-      <p>Ronnie Mitra is the Director of Design at CA's API Academy.  He often wears colourful shoes.</p>
+      <p>Ronnie Mitra is the Director of Design at CA's API Academy.  He sees you when you're sleeping.</p>
     </td>
     <td valign="top">
       <ul>
@@ -21,7 +21,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">TBD</th>
+    <th valign="top" align="left">The Flexibility-Usability Tradeoff</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -30,13 +30,13 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p>
+      <p>The flexibility-usability tradeoff is identified as a principle that applies to all design in the book Universal Principles of Design (Butler, Holden, Lidwell).  It is highly applicable to APIs and in this talk I will cover examples of its application.
       </p>
     </td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">
+    <td valign="top">http://www.amazon.co.uk/Universal-Principles-Design-Usability-Perception/dp/1592530079
     </td>
   </tr>
   <tr>

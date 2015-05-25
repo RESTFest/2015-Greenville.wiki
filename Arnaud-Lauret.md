@@ -23,6 +23,39 @@
 <table>
   <tr>
     <th valign="top">Title</th>
+    <th valign="top" align="left">Explicitly tell what you can't do and why with hypermedia controls</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">
+       <a href="Five-In-Five">Five-In-Five</a> 
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">Hypermedia controls usually define:<ul>
+<li>What you could do: a list a potentially possible actions (you'll know if you can actually do an action by triggering it).</li> 
+<li>Or what you can do: a subset of potentially possible actions containing only the actually possible actions (if an action is impossible, you will not be aware of its existence).
+</ul>
+These 2 options can sometime give a poor user experience (for both end user and developer) for certain use cases.<br> 
+I'll explain how I have handled this kind of use case and also how I think I should have handled this, as I'm not really satisfied with my first solution (and maybe someone will have a good idea to solve this problem!).
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">
+   </td>
+  </tr>
+</table>
+<!--
+<table>
+  <tr>
+    <th valign="top">Title</th>
     <th valign="top" align="left">To be defined</th>
   </tr>
   <tr>
@@ -47,6 +80,7 @@
    </td>
   </tr>
 </table>
+-->
 <!--
 <table>
   <tr>

@@ -1,3 +1,32 @@
+<h3>Proposed Talks</h3>
+<a name="representor"></a> 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Internet of Everything</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>I will be demonstrating an example of integrating GPS sensor data running on a <a href="http://tessel.io">Tessel</a> to services that convert locations into places, <a href="http://dbpedia.org">DBPedia</a> and conventional web documents via resources, JSON-LD, SPARQL, RDF, Linked Data, etc.</p>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBA</td>
+  </tr>
+</table>
+
 ![](http://bosatsu.net/images/briansletten.jpg)
 
 Brian Sletten is a liberal arts-educated software engineer with

@@ -7,7 +7,7 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+    <td valign="top">Hopefully an Extended Talk</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>

@@ -27,6 +27,34 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Moving from Level 2 to Level 3 : Hypermedia All the Lights!</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>I will be demonstrating converting the Hue Philips Lighting REST API from Level 2 to Level 3 on the RMM.</p>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBA</td>
+  </tr>
+</table>
+
+
 ![](http://bosatsu.net/images/briansletten.jpg)
 
 Brian Sletten is a liberal arts-educated software engineer with

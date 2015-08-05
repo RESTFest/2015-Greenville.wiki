@@ -65,7 +65,7 @@ These 2 options can sometime give a poor user experience (for both end user and 
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-    A short demo of how customizing Swagger and Swagger UI with <a target="_blank" href="http://swagger.io/specification/#vendorExtensions">Vendor Extensions</a>
+    A short demo of how to customize Swagger and Swagger UI with <a target="_blank" href="http://swagger.io/specification/#vendorExtensions">Vendor Extensions</a> to add your own structured information.
     </td>
   </tr>
   <tr>

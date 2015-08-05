@@ -34,11 +34,38 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">Hypermedia controls usually define:<ul>
-<li>What you could do: a list a potentially possible actions (you'll know if you can actually do an action by triggering it).</li> 
-<li>Or what you can do: a subset of potentially possible actions containing only the actually possible actions (if an action is impossible, you will not be aware of its existence).
+<li>What you could do.</li> 
+<li>Or what you can do.</li>
 </ul>
-These 2 options can sometime give a poor user experience (for both end user and developer) for certain use cases.<br> 
-I'll explain how I have handled this kind of use case and also how I think I should have handled this, as I'm not really satisfied with my first solution (and maybe someone will have a good idea to solve this problem!).
+These 2 options can sometime give a poor user experience (for both end user and developer) for certain use cases, sometimes you need to know explicitly what you can't do (and why). 
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">
+   </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Beyond Swagger and Swagger UI</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">
+        <a href="Five-In-Five">Five-In-Five</a> 
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+    A short demo of how customizing Swagger and Swagger UI with <a target="_blank" href="http://swagger.io/specification/#vendorExtensions">Vendor Extensions</a>
     </td>
   </tr>
   <tr>

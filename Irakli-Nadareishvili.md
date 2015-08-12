@@ -4,7 +4,7 @@
      <img src="https://pbs.twimg.com/profile_images/378800000710101155/3982fb3e78ddd2828580098adb591c2f.png" />
     </td>
     <td valign="top">
-      <p>Director of API Strategy at CA Technologies' <a href="http://apiacademy.co">API Academy</a>. Failed physicist, recovering news media developer, self-proclaimed Hypermedia fanatic, student of product design and UX.
+      <p>Director of API Strategy at CA Technologies' <a href="http://apiacademy.co">API Academy</a>. Failed physicist, recovering news media developer, self-proclaimed Hypermedia fanatic, student of product design and UX. Loves Node.js, Docker and [frozen yogurt](http://api.froyo.io).
 </p>
     </td>
     <td valign="top">

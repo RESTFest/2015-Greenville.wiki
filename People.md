@@ -12,3 +12,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Ronnie Mitra](Ronnie-Mitra)
  1. [Shelby Switzer](Shelby-Switzer)
  1. [Brian Sletten](Brian-Sletten)
+ 1. [Irakli Nadareishvili](Irakli-Nadareishvili)

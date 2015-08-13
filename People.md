@@ -13,7 +13,6 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Shelby Switzer](Shelby-Switzer)
  1. [Brian Sletten](Brian-Sletten)
  1. [Irakli Nadareishvili](Irakli-Nadareishvili)
-
  1. [Thomas Velthoven](Thomas-Velthoven)
  1. [Erik Azar](Erik-Azar)
  1. [Michael Shengaout](Michael-Shengaout)

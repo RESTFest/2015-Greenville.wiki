@@ -25,7 +25,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Emmanuel Paraskakis](Emmanuel-Paraskakis)
  1. [Jakub Nesetril](Jakub-Nesetril)
  1. [Todd Fredrich](Todd-Fredrich)
- 1. [Christopher Woodruff](Christopher-Woodruff)
+ 1. [Chris Woodruff](Chris-Woodruff)
  1. [Ryan McAllan](Ryan-McAllan)
  1. [Dave Goldberg](Dave-Goldberg)
  1. [Ben Longden](Ben-Longden)

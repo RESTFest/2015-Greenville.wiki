@@ -16,7 +16,7 @@
   </p>
 </td>
 <td>
-  <img src="https://pbs.twimg.com/media/Bxna4oXIEAAXCC7.png" width="600" />
+  <img src="https://pbs.twimg.com/media/Bxna4oXIEAAXCC7.png" width="300" />
 </td>
 </tr>
 </table>

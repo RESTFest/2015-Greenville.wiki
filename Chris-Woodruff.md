@@ -23,22 +23,22 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">Something on Open Data Protocol (OData v4) that will piss people off</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"></td>
+    <td valign="top">Unknown</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top"></td>
+    <td valign="top">Unknown</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"></td>
+    <td valign="top">Unknown</td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top">None at this time</td>
   </tr>
 </table>

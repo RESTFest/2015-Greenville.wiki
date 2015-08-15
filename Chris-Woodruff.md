@@ -23,7 +23,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Something on Open Data Protocol (OData v4) that will piss people off</th>
+    <th valign="top" align="left">Something on Open Data Protocol (OData v4) that will piss people off :-) (I kid I kid)</th>
   </tr>
   <tr>
     <th valign="top">Level</th>

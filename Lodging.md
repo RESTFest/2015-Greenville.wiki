@@ -34,5 +34,11 @@ If/when we know we have a discount or preferred hotel, we'll post it here.
       <td>2015-09-16 (Wed)</td>
       <td>2015-09-20 (Sun)</td>
     </tr>
+    <tr>
+      <td><a href="Dilip-Krishnan">Dilip Krishnan</a></td>
+      <td>Hyatt Regency</td>
+      <td>2015-09-16 (Wed)</td>
+      <td>2015-09-19 (Sat)</td>
+    </tr>
   </tbody>
 </table>

@@ -2,4 +2,26 @@ Andrus Adamchik is a software practitioner at [ObjectStyle](http://www.objectsty
 
 ## Proposed Talks
 
-TODO
+<a name="LinkRest"></a> 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">LinkRest</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>LinkRest is a simple HTTP-based "protocol" and an open-source framework to build model-driven
+REST data services. The technology emerged from practical needs when building dozens of REST APIs for a fairly big enterprise. It is designed to address a number of important concerns such as "refining" business data models before exposing them as APIs, fine-grained authorization, integration with alternative backends and various enterprise systems. 
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBA</td>
+  </tr>
+</table>

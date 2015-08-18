@@ -58,7 +58,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">9:00-12:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Demos of HTTP clients, servers, formats, etc.<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2014-Greenville/wiki/Stack-Day">Various Attendees</a><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2015-Greenville/wiki/Stack-day">Various Attendees</a><br /></td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">12:00-1:00<br /></td>

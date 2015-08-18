@@ -13,3 +13,5 @@ Example StackDay topics:
  * "Here's a cool demo!"
 
 ### This Year's StackDay Talks:
+
+Shelby Switzer – API-in-a-Box: Civic hacking with hypermedia API containers

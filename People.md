@@ -32,3 +32,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [James Snell](James-Snell)
  1. [Leonard Richardson](Leonard-Richardson)
  1. [Dilip Krishnan](Dilip Krishnan)
+ 1. [Mayank Gupta](Mayank Gupta)

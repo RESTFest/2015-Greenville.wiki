@@ -34,3 +34,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Dilip Krishnan](Dilip Krishnan)
  1. [Mayank Gupta](Mayank Gupta)
  1. [James Higginbotham](James Higginbotham)
+ 1. [Matthew Erbs](Matthew-Erbs)

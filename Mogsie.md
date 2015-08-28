@@ -8,4 +8,4 @@ Last year I did a popular talk about how StateCharts cause user interface code t
 
 Talk proposal
 -------------
-This year I am going to show off OpenSearch on the [Stack-Day]. I'm basically going to show the web services of our unreleased version of our CMS (yes, a CMS, how original!) — specifically how clients can search for things, without necessarily knowing the domain of the items being searched for.  I'll introduce OpenSearch, and show how a generic client can provide complicated queries without knowing any specifics.
+This year I am going to show off OpenSearch on the [Stack-Day](Stack-Day). I'm basically going to show the web services of our unreleased version of our CMS (yes, a CMS, how original!) — specifically how clients can search for things, without necessarily knowing the domain of the items being searched for.  I'll introduce OpenSearch, and show how a generic client can provide complicated queries without knowing any specifics.

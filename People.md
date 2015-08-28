@@ -35,3 +35,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Mayank Gupta](Mayank Gupta)
  1. [James Higginbotham](James Higginbotham)
  1. [Matthew Erbs](Matthew-Erbs)
+ 1. [Erik Mogensen](Mogsie)

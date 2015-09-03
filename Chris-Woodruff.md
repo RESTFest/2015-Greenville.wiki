@@ -35,10 +35,13 @@
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"><a href="http://www.odata.org/">OData Home</a></td>
-    <td valign="top"><a href="https://github.com/OData">OData Repos on GitHub</a></td>
-    <td valign="top"><a href="https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=odata">Oasis Info on OData Standards</a></td>
-
+    <td valign="top">
+      <ul>
+        <li><a href="http://www.odata.org/">OData Home</a></li>
+        <li><a href="http://github.com/OData">OData Repos on GitHub</a></li>
+        <li><a href="https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=odata">Oasis Info on OData Standards</a></li>
+      </ul>   
+    </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>

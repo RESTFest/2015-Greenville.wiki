@@ -18,6 +18,6 @@ I heard from [Mogsie](Mogsie) about RESTFest and I am coming because it seems li
 
 ### thoughts about a _"Five In Five"_
 
-My last year has been mainly about combining websockets and REST in a meaningful way with the purpose of providing real-time trading data to browsers.
+My last year has been mainly about combining REST with websockets in a meaningful way with the purpose of providing real-time trading data to browsers.
 I will prepare a short presentation on that subject. I am eager to hear what people think of our approach and how we could improve.
 

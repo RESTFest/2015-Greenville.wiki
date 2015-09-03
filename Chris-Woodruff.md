@@ -23,19 +23,22 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Something on Open Data Protocol (OData v4) that will piss people off :-) (I kid I kid)</th>
+    <th valign="top" align="left">What you did not know about the Open Data Protocol (OData)</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top">Unknown</td>
+    <td valign="top">(<a href="Extended-Talk">Extended Talk</a> or <a href="Five-In-Five">Five-In-Five</a>)</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">Unknown</td>
+    <td valign="top">Just an overview of OData and how people are using it for REST APIs. There are a lot of misconceptions and biases against OData from past versions of the protocol. I want to dispel some of the myths and give attendees a chance to learn, start conversations about OData and ask questions.</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">Unknown</td>
+    <td valign="top"><a href="http://www.odata.org/">OData Home</a></td>
+    <td valign="top"><a href="https://github.com/OData">OData Repos on GitHub</a></td>
+    <td valign="top"><a href="https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=odata">Oasis Info on OData Standards</a></td>
+
   </tr>
   <tr>
     <th valign="top">Slides</th>

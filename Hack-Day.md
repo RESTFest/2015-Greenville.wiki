@@ -5,10 +5,14 @@ REST Fest Hack Day is a bit different in the world of Hack-a-thons. The Hack Day
 
 Often, we start with a centralizing idea, spec, theme, or goal. Then we build clients, servers, middle-ware and attempt to get them all working together toward the end of the day.
 
+Add your idea below--feel free to make more pages, if you need. Also, tell the [mailing list](http://groups.google.com/group/rest-fest), so we can discuss it in more depth.
+
 ## Ideas
 
 Write up your idea. Put your name by it. We'll vote the week before REST Fest on the [rest-fest Google Group](http://groups.google.com/group/rest-fest).
 
-* --- your idea goes here --- :bulb:
+##### --- your idea goes here ---
+Write up the brilliant :bulb: in this space. You can link directly to your idea since it has it's very own header. :smile:
 
-* Partner with the [Docker global hack day](https://blog.docker.com/2015/07/announcing-docker-global-hack-day-3/)? - [Doug Cone](https://github.com/nullvariable)
+##### Partner with the [Docker global hack day](https://blog.docker.com/2015/07/announcing-docker-global-hack-day-3/)?
+added by [Doug Cone](https://github.com/nullvariable)

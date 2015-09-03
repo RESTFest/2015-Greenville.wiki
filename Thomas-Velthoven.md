@@ -16,7 +16,7 @@ My heart lies in c programming but I have shifted to Java and Javascript as my p
 
 I heard from [Mogsie](Mogsie) about RESTFest and I am coming because it seems like a great place to meet like minded people that have things to share that they are as passionate about as I am about my work stuff.
 
-## thoughts about a "Five In Five"
+### thoughts about a _"Five In Five"_
 
 My last year has been mainly about combining websockets and REST in a meaningful way with the purpose of providing real-time trading data to browsers.
 I will prepare a short presentation on that subject. I am eager to hear what people think of our approach and how we could improve.

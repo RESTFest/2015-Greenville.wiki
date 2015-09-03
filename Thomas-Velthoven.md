@@ -21,3 +21,4 @@ I heard from [Mogsie](Mogsie) about RESTFest and I am coming because it seems li
 My last year has been mainly about combining REST with websockets in a meaningful way with the purpose of providing real-time trading data to browsers.
 I will prepare a short presentation on that subject. I am eager to hear what people think of our approach and how we could improve.
 
+> [gpg](http://files.thovel.net/D928939B_gpg.asc), [php](https://s3-eu-west-1.amazonaws.com/files.thovel.net/FD0ED1EA_ssh.key)

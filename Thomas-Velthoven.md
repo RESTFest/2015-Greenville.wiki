@@ -6,7 +6,7 @@ I am a programmer since I was 24 and have been doing Internet stuff professional
 
 I have worked in factory automation, recruitment, newspaper publishing and finance. 
 
-I currently work at a tiny daughter company of the [Oslo Stock Exchange and Clearing house](http://www.osloborsvps.no/obvps_eng/Oslo-Boers-VPS) called [Oslo Market Solutions](http://www.oslomarketsolutions.no/)
+I currently work at a tiny daughter company of the [Oslo Stock Exchange and connected Clearing house](http://www.osloborsvps.no/obvps_eng/Oslo-Boers-VPS) called [Oslo Market Solutions](http://www.oslomarketsolutions.no/)
 
 At OMS I am mainly involved in providing web based real-time presentation of trading information.
 To be honest, I was a bit sceptical about the REST religion when I first met people who preached it but I have since learned my lesson and live REST on a daily basis although we do quite a lot of websocket stuff too.

@@ -13,7 +13,7 @@ To be honest, I was a bit sceptical about the REST religion when I first met [pe
 
 My heart lies in c programming but I have shifted to Java and Javascript is my primary professional platform.
 
-I heard from [Eric Mogensen] about RESTFest and I am coming because it seems like a great place to meet like minded people that have something to share that they are as passionate about.
+I heard from [Eric Mogensen](Eric Mogensen) about RESTFest and I am coming because it seems like a great place to meet like minded people that have something to share that they are as passionate about.
 
 # thoughts about a "Five In Five"
 

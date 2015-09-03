@@ -11,7 +11,7 @@ I currently work at a tiny daughter company of the [Oslo Stock Exchange and conn
 At OMS I am mainly involved in providing web based real-time presentation of trading information.
 To be honest, I was a bit sceptical about the REST religion when I first met [people](Mogsie) who were passionate about it. I have since learned my lesson and live REST on a daily basis although we do quite a lot of websocket stuff too.
 
-My heart lies in c programming but I have shifted to Java and Javascript is my primary professional platform.
+My heart lies in c programming but I have shifted to Java and Javascript as my primary professional platform.
 
 I heard from [Mogsie](Mogsie) about RESTFest and I am coming because it seems like a great place to meet like minded people that have something to share that they are as passionate about.
 

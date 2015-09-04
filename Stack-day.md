@@ -14,4 +14,5 @@ Example StackDay topics:
 
 ### This Year's StackDay Talks:
 
-Shelby Switzer – [API-in-a-Box](https://github.com/switzersc/api-in-a-box): Civic hacking with hypermedia API containers
+**Shelby Switzer** – [API-in-a-Box](https://github.com/switzersc/api-in-a-box): Civic hacking with hypermedia API containers
+**Mike Amundsen** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)

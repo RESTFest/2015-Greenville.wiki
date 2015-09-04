@@ -40,7 +40,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Bryan Austin](Bryan-Austin)
  1. [Court Brown](Court-Brown)
  1. [Keith Casey](Keith-Casey)
- 1. [Joshua Johnson](Joshua-Johnson]
+ 1. [Joshua Johnson](Joshua-Johnson)
  1. [Eli Knebel](Eli-Knebel)
  1. [Bonnie Mattson](Bonnie-Mattson)
  1. [Edward Moore](Edward-Moore)

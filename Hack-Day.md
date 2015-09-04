@@ -19,3 +19,7 @@ We'll have a server on-hand that provides a simple API and outputs responses in 
 
 ##### Partner with the [Docker global hack day](https://blog.docker.com/2015/07/announcing-docker-global-hack-day-3/)?
 added by [Doug Cone](https://github.com/nullvariable)
+
+##### Hypermedia Swagger Hack
+Define an hypermedia API with Swagger and use to with render documentation, generate server, ...  
+(*added by [Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret)*)

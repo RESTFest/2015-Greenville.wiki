@@ -1,4 +1,4 @@
-[Hack Day Idea](../Hack Day)
+[Hack Day Idea](Hack Day)
 
 ### Idea
  - by BigBlueHat

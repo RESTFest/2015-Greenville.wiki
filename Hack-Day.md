@@ -24,7 +24,7 @@ added by [Doug Cone](https://github.com/nullvariable)
 Define an hypermedia API with Swagger and use to with render documentation, generate server, ...  
 (*added by [Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret)*)
 
-##### Hyper(video)media API
+##### [Hyper(video)media API](https://github.com/RESTFest/2015-Greenville/wiki/Hyper-video-media-API)
 
 We’ve filmed REST Fest talks since nearly the beginning—professionally for the last 3 years. Because of that, we’ve got quite a collection. It currently lives at http://videos.restfest.org/ which is just a Vimeo channel page for the previous year. Finding content is a fiddly, error prone process of searching all of Vimeo and usually coming up short.
  

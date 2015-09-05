@@ -29,3 +29,21 @@ As a REST developer, I want...
  - to confirm that I am the presentor
    - so that
      - my comments, links, etc get "promoted" / highlighted
+
+
+### Requirements
+
+Server:
+ - MUST
+   - use one (or more) Hypermedia media type
+   - use the Vimeo API (or HTML) to extract or wrap the existing collection
+   - use simple / cheap hosting
+ - SHOULD
+   - implement a standard feed one (or more) feed formats (Atom, Activity Streams 2.0) for
+     - search results
+     - lists
+     - main list / index
+ - MAY
+   - provide full text search of descriptions
+   - provide [Clarify](http://clarify.io/) API integration
+   - provide an HTML5 video viewer (for future hosting on other static or NoSQL hosting)

@@ -14,7 +14,7 @@ Write up your idea. Put your name by it. We'll vote the week before REST Fest on
 ##### --- your idea goes here ---
 Write up the brilliant :bulb: in this space. You can link directly to your idea since it has it's very own header. :smile:
 
-##### [Hypermedia Client Hack-ery] 
+##### [Hypermedia Client Hack-ery](https://github.com/RESTFest/2015-Greenville/wiki/Hypermedia-Client-Hackery) 
 We'll have a server on-hand that provides a simple API and outputs responses in multiple hypermedia formats (HAL, Cj, Siren, UBER, etc.). Teams get together and create a generic hypermedia client that can handle at least one of the formats. Near the end of the day, new features/functionality will be added to the service -- well-implemented hypermedia clients will get the new features automatically w/o any code changes. _Everyone goes home a winner!_ :smile: (*mamund*)
 
 ##### Partner with the [Docker global hack day](https://blog.docker.com/2015/07/announcing-docker-global-hack-day-3/)?

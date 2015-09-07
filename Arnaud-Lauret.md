@@ -5,8 +5,9 @@
     </td>
     <td valign="top">
       <p>IT architect at AXA Banque and <a href="http://apihandyman.io/about/">API Handyman</a></p>
+      <p>Not an expert coder (working on it!) but nothing is impossible with a clever mind ... and google or stackoverflow.</p>
       <p>I apologize in advance for any misuse of the english language and fren(ch)glish speaking :o)</p>
-      <p>How to pronounce my name in english? It's easy: r-no lo-ray.
+      <p>How to pronounce my name in english? It's easy: r-no lo-ray.</p>
     </td>
     <td valign="top">
       <ul>
@@ -23,7 +24,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Explicitly tell what you can't do and why with hypermedia controls</th>
+    <th valign="top" align="left">Hypermedia controls</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -33,39 +34,7 @@
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">Hypermedia controls usually define:<ul>
-<li>What you could do.</li> 
-<li>Or what you can do.</li>
-</ul>
-These 2 options can sometime give a poor user experience (for both end user and developer) for certain use cases, sometimes you need to know explicitly what you can't do (and why). 
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top">
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top">
-   </td>
-  </tr>
-</table>
-<table>
-  <tr>
-    <th valign="top">Title</th>
-    <th valign="top" align="left">Beyond Swagger and Swagger UI</th>
-  </tr>
-  <tr>
-    <th valign="top">Level</th>
-    <td valign="top">
-        <a href="Five-In-Five">Five-In-Five</a> 
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Abstract</th>
-    <td valign="top">
-    A short demo of how to customize Swagger and Swagger UI with <a target="_blank" href="http://swagger.io/specification/#vendorExtensions">Vendor Extensions</a> to add your own structured information.
+    <td valign="top">How the different way of providing hypermedia controls can affect end user and developer experience.
     </td>
   </tr>
   <tr>

@@ -11,7 +11,7 @@ A Hypermedia API server will be available and running that supports the same API
  * [UBER](http://rawgit.com/uber-hypermedia/specification/master/uber-hypermedia.html)
  * ???
 
-NOTE: _The initial server code will be posted to github before the hackathon begins and is likely to change along the way -- including **during** the hackathon.
+NOTE: _The initial server code will be posted to github before the hackathon begins and is likely to change along the way -- including **during** the hackathon._
 
 ###Building Your Client
 Each team/person can select which hypermedia format(s) will be supported by that client application. NOTE: _Source code for sample client apps will be available for use and review._ 

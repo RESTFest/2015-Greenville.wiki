@@ -16,3 +16,4 @@ Example StackDay topics:
 
  * **Shelby Switzer** – [API-in-a-Box](https://github.com/switzersc/api-in-a-box): Civic hacking with hypermedia API containers
  * **Mike Amundsen** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)
+ * **Arnaud Lauret** - A demo of Swagger definition customization with [Vendor Extensions](http://swagger.io/specification/#vendorExtensions) and render with Swagger editor and Swagger UI

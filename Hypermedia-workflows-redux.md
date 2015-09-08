@@ -4,7 +4,7 @@ Hypermedia workflows redux
 Hack day proposal
 -----------------
 
-Take the hypermedia "worker" media type built for the 2013 hack day, and build clients that understand how to "make a move" and perhaps "present a board"
+Take the hypermedia ["work order" media type](https://github.com/RESTFest/2013-Greenville/wiki/Work-order) built for the 2013 hack day, and build clients that understand how to "make a move" and perhaps "present a board".  "Work" here means making an actual chess move.
 
 The goal is to produce a "workflow-like" system which can play a distributed game of chess.
 
@@ -23,7 +23,7 @@ Preparations
 ------------
 Before the event, we need to define the worker media type (already done), along with the language of the board and legal moves (should happen on this page).
 
-> For the board, I suggest a [FEN String](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation), as it's plain text, easy to understand and helpful when debugging a board.  There are also [visualizations of FEN strings](http://chessforeva.blogspot.de/2009/10/3d-chess-diagram-from-fen.html) available that could be used by participants the hack day, [tools to create test data](http://www.chess-poster.com/english/fen/fen_epd_viewer.htm), there are [libraries for checking validity](https://github.com/jhlywa/chess.js), checkmates etc.  There's even been a [codegolf](http://codegolf.stackexchange.com/questions/10843/chess-calculate-all-legal-moves-from-fen-string-ignoring-castling-and-en-passa) to calculate the list of legal moves based on fen strings, which may come in handy!
+> For the board, I suggest a [FEN String](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation), as it's plain text, easy to understand and helpful when debugging a board.  There are also [visualizations of FEN strings](http://chessforeva.blogspot.de/2009/10/3d-chess-diagram-from-fen.html) available that could be used by participants the hack day, [tools to create test data](http://www.chess-poster.com/english/fen/fen_epd_viewer.htm), there are [libraries for checking validity](https://github.com/jhlywa/chess.js), checkmates, loading/saving FEN, getting a list of legal moves, making moves etc.
 
 > For the legal moves, I'm a fan of [PGN](https://en.wikipedia.org/wiki/Portable_Game_Notation) (i.e. the subset of PGN which identifies a move. So e.g. `Nxf7` would identify a Knight taking on f7.  The _list of legal moves_ could be as simple as a whitespace-separated String of these, and the _chosen move_ would be one of those "words".
 

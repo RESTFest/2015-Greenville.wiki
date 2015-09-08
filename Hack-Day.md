@@ -44,7 +44,7 @@ Win 'em over with some value.
 by [Ryan MacAwesome](http://github.com/rhynodesigns)
  - :speech_balloon: [BigBlueHat](http://github.com/BigBlueHat/) recommends looking at [comics.org](http://comics.org) and [openlibrary.org](http://openlibrary.org). Both are (iirc) Django based. They have minimal (if any) API. They could both greatly benefit from a Hypermedia API and/or richer HTML. Great idea, Mr. MacAwesome.
 
-##### Hypermedia workflows redux
+##### [[Hypermedia workflows redux]]
 
 It's hard to beat Ryan MacAwesome's proposal, but I'll try.  A couple of years ago we had a [hack day based on workflow systems](https://github.com/RESTFest/2013-Greenville/wiki/Hack-Day), where the host brought a server which exposed a few media types and "passed out work" to the clients that were built in all sorts of languages.  Back then, common feedback was that people wanted to write their own servers, or even they wanted to describe new workflows to the server so that it could orchestrate things in new ways.
 

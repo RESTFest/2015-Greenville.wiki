@@ -18,3 +18,4 @@ Example StackDay topics:
  * **Mike Amundsen** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)
  * **Arnaud Lauret** - A demo of Swagger definition customization with [Vendor Extensions](http://swagger.io/specification/#vendorExtensions) and render with Swagger editor and Swagger UI
  * **Erik Mogensen** — Show off how OpenSearch can be used to allow clients to discover search facets using "hypermedia"
+ * **Eric Oestrich** - Kubernetes and docker, how they help with deploying your fancy hypermedia application

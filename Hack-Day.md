@@ -41,4 +41,4 @@ Create pull requests if successful.
 Let's help some people out.
 Win 'em over with some value.
 by [Ryan MacAwesome](http://github.com/rhynodesigns)
- - [BigBlueHat] recommends looking at [comics.org](http://comics.org) and [openlibrary.org](http://openlibrary.org). Both are (iirc) Django based. They have minimal (if any) API. They could both greatly benefit from a Hypermedia API and/or richer HTML. Great idea, Mr. MacAwesome.
+ - :speech_balloon: [BigBlueHat](http://github.com/BigBlueHat/) recommends looking at [comics.org](http://comics.org) and [openlibrary.org](http://openlibrary.org). Both are (iirc) Django based. They have minimal (if any) API. They could both greatly benefit from a Hypermedia API and/or richer HTML. Great idea, Mr. MacAwesome.

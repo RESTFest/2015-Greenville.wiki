@@ -43,3 +43,11 @@ Let's help some people out.
 Win 'em over with some value.
 by [Ryan MacAwesome](http://github.com/rhynodesigns)
  - :speech_balloon: [BigBlueHat](http://github.com/BigBlueHat/) recommends looking at [comics.org](http://comics.org) and [openlibrary.org](http://openlibrary.org). Both are (iirc) Django based. They have minimal (if any) API. They could both greatly benefit from a Hypermedia API and/or richer HTML. Great idea, Mr. MacAwesome.
+
+##### Hypermedia workflows redux
+
+It's hard to beat Ryan MacAwesome's proposal, but I'll try.  A couple of years ago we had a [hack day based on workflow systems](https://github.com/RESTFest/2013-Greenville/wiki/Hack-Day), where the host brought a server which exposed a few media types and "passed out work" to the clients that were built in all sorts of languages.  Back then, common feedback was that people wanted to write their own servers, or even they wanted to describe new workflows to the server so that it could orchestrate things in new ways.
+
+My proposal is to allow just that by allowing for "decision making" hypermedia clients that can tell the server what course of action to do next, based on the history of the thing in question, provided to the decision making client, along with hypermedia controls on what it decides to do.
+
+For a full example, we could try to build a "hypermedia chess game" (it's done before) but where the clients know they're playing chess, but the server doesn't.  We might get a repeat of the hypermedia client that didn't know it was playing chess to see some really poor chess games, but also interactive chess games where (in a browser) you hop between chess games at random, playing the "next" move, for black or white. By [Erik Mogensen](Mogsie)

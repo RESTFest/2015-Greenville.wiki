@@ -33,6 +33,7 @@ What better way to fix it than to have ~50 people spend a full day creating a se
 ##### Collaborative Book
 Let's combine our experience and assemble some chapters on "API pitfalls" and/or "API Lessons" that we can share with the community. They may be technical or product-related in nature. Contribute an existing article as your chapter, write a new chapter, or team up with someone if you prefer. We can use plain text or markdown to publish to LeanPub, generate an eBook, and share it for free. If interested, we can solidify the book's theme, title, and outline w/ assignments. 
 by [James Higginbotham](https://github.com/jhigginbotham)
+ - :speech_balloon: [BigBlueHat](http://github.com/BigBlueHat) - I really like where this is headed! What do you think about doing this as an "always on" project related to our Video's Project? Regardless of the Hack Day, I can setup a repo for us all to start doing just what you describe, then we could try and publish the LeanPub book before the end of the year or at the time the next REST Fest is announced. Great thinking, James! :books: 
 
 #### Open Source Project - Hypermedia Level-up
 Pick an open source project(s) that is super useful, up and coming, or just plain likable.

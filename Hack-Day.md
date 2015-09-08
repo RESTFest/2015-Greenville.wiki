@@ -33,3 +33,11 @@ What better way to fix it than to have ~50 people spend a full day creating a se
 ##### Collaborative Book
 Let's combine our experience and assemble some chapters on "API pitfalls" and/or "API Lessons" that we can share with the community. They may be technical or product-related in nature. Contribute an existing article as your chapter, write a new chapter, or team up with someone if you prefer. We can use plain text or markdown to publish to LeanPub, generate an eBook, and share it for free. If interested, we can solidify the book's theme, title, and outline w/ assignments. 
 by [James Higginbotham](https://github.com/jhigginbotham)
+
+#### Open Source Project - Hypermedia Level-up
+Pick an open source project(s) that is super useful, up and coming, or just plain likable.
+Fork it and make it Hypermedia awesome.
+Create pull requests if successful.
+Let's help some people out.
+Win 'em over with some value.
+by [Ryan MacAwesome](http://github.com/rhynodesigns)

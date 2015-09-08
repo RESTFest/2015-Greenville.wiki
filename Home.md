@@ -26,7 +26,7 @@
  * [People](wiki/People)
  * [Agenda](wiki/Agenda)
    * Thursday
-     * [Hack Day Thursday(draft)](wiki/Hack Day)
+     * [Hack Day Thursday Proposals](wiki/Hack Day)
    * Friday
      * [Stack Day Friday](wiki/Stack-Day)
      * [Keynote Friday](wiki/Keynote)

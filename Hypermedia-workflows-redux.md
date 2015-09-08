@@ -23,6 +23,10 @@ Preparations
 ------------
 Before the event, we need to define the worker media type (already done), along with the language of the board and legal moves (should happen on this page).
 
+> For the board, I suggest a [FEN String](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation), as it's plain text, easy to understand and helpful when debugging a board.  There are also [visualizations of FEN strings](http://chessforeva.blogspot.de/2009/10/3d-chess-diagram-from-fen.html) available that could be used by participants the hack day, [tools to create test data](http://www.chess-poster.com/english/fen/fen_epd_viewer.htm), there are [libraries for checking validity](https://github.com/jhlywa/chess.js), checkmates etc.  There's even been a [codegolf](http://codegolf.stackexchange.com/questions/10843/chess-calculate-all-legal-moves-from-fen-string-ignoring-castling-and-en-passa) to calculate the list of legal moves based on fen strings, which may come in handy!
+
+> For the legal moves, I'm a fan of [PGN](https://en.wikipedia.org/wiki/Portable_Game_Notation) (i.e. the subset of PGN which identifies a move. So e.g. `Nxf7` would identify a Knight taking on f7.  The _list of legal moves_ could be as simple as a whitespace-separated String of these, and the _chosen move_ would be one of those "words".
+
 Static files should be made to serve as test data for clients, using hypermedia controls to guide them through a fictional game of chess when served using a simple web server.
 
 A "pick the first legal move" client should be built to serve as a tester for servers.
@@ -73,4 +77,4 @@ If the full proposal is chosen the end result would be:
 - a few servers that service the needs of chess playing clients only
 - a few servers that service the needs of both chess playing clients and arbiters
 
-In the end we should be able to play a good game of chess.  Maybe someone will write an arbiter that (when a move has been chosen) uses the [Text-to-Speech](https://github.com/jmrgn/RestFest-HackDay) worker built two years ago to read the moves out loud as they happen, perhaps with witty commentary.
+In the end we should be able to play a good game of chess.  Maybe someone will write a server or arbiter that (when a move has been chosen) uses (creates _work_ for) the [Text-to-Speech](https://github.com/jmrgn/RestFest-HackDay) worker built two years ago to read the moves out loud as they happen, perhaps with witty commentary.

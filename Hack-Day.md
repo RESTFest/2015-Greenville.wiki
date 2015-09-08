@@ -35,7 +35,7 @@ Let's combine our experience and assemble some chapters on "API pitfalls" and/or
 by [James Higginbotham](https://github.com/jhigginbotham)
  - :speech_balloon: [BigBlueHat](http://github.com/BigBlueHat) - I really like where this is headed! What do you think about doing this as an "always on" project related to our Video's Project? Regardless of the Hack Day, I can setup a repo for us all to start doing just what you describe, then we could try and publish the LeanPub book before the end of the year or at the time the next REST Fest is announced. Great thinking, James! :books: 
 
-#### Open Source Project - Hypermedia Level-up
+##### Open Source Project - Hypermedia Level-up
 Pick an open source project(s) that is super useful, up and coming, or just plain likable.
 Fork it and make it Hypermedia awesome.
 Create pull requests if successful.
@@ -51,3 +51,5 @@ It's hard to beat Ryan MacAwesome's proposal, but I'll try.  A couple of years a
 My proposal is to allow just that by allowing for "decision making" hypermedia clients that can tell the server what course of action to do next, based on the history of the thing in question, provided to the decision making client, along with hypermedia controls on what it decides to do.
 
 For a full example, we could try to build a "hypermedia chess game" (it's done before) but where the clients know they're playing chess, but the server doesn't.  We might get a repeat of the hypermedia client that didn't know it was playing chess to see some really poor chess games, but also interactive chess games where (in a browser) you hop between chess games at random, playing the "next" move, for black or white. By [Erik Mogensen](Mogsie)
+
+ - :speech_balloon: I've *never* been disappointed by anything Mr. Mogensen has suggested/presented! I like chess, so I'm down with this one too! [Ryan MacAwesome](http://github.com/rhynodesigns)

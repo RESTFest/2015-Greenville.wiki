@@ -4,10 +4,10 @@
      <img src="https://avatars3.githubusercontent.com/u/94378?v=3&s=460" />
     </td>
     <td valign="top">
-      <p>API architect and Founder of <a href="http://launchany.com/">LaunchAny</a>, an API and cloud native consulting agency.</p>
-      <p>You may have seen me in such newsletters as <a href="http://apideveloperweekly.com">API Developer Weekly</a></p> 
+      <p>API architect and Founder of <a href="http://launchany.com/">LaunchAny</a>, an API and cloud native consultancy.</p>
+      <p>You may have seen me in such newsletters as <a href="http://apideveloperweekly.com">API Developer Weekly</a> and <a href="http://clouddeveloperweekly.com">Container and Cloud Weekly</a></p> 
       <p>I enjoy helping teams architect solutions that solve business problems for others and APIs are key to doing that.</p>
-      <p>I have been coding since I was 9ish (BASIC and 6502 Assembly on the C-64) and have been thinking about picking it up again.</p>
+      <p>I have been coding since I was 9ish (BASIC and 6502 Assembly on the C-64) and have been thinking about picking it up again for fun and torture.</p>
     </td>
     <td valign="top">
       <ul>

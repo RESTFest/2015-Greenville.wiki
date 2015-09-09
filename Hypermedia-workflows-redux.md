@@ -42,7 +42,7 @@ Adventurous souls might use `<a hrefs>` from the github page to start off a rand
 Supervisor
 ==========
 
-In addition to the above, where the server knows the rules of chess, a couple of more components could be commissioned at the hack day, in order to produce a server that doesn't know chess either, by adding an "supervisor" to the mix:
+In addition to the above, where the server knows the rules of chess, a couple of more components could be commissioned at the hack day, in order to produce a server that doesn't know chess either, by adding a "supervisor" to the mix:
 
 - The ignorant server would (in addition to what the server does):
   - when a worker makes "a move" provide a "feed" of decisions to be made to another type of worker, called the supervisor

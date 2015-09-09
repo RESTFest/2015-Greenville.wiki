@@ -94,6 +94,7 @@ To make things easy let's use a HAL based document, for (somewhat) easier toolin
 Here's an example of a supervisor that is being told that we're at a pristine board, and the first move was "e4", with the URL to where the server wants the supervisor's decisions to be sent.  The "data" sent comes from a worker that knows how to [make a move](https://github.com/RESTFest/2013-greenville/wiki/Work-order#httpmogsiecom2013workflowmake-chess-move).
 
     GET /chess-game/23j89nuklyedsio/
+    Accept: application/vnd.mogsie.workflow.events+json
 
     200 OK
     Content-Type: application/vnd.mogsie.workflow.events+json
@@ -110,7 +111,12 @@ Here's an example of a supervisor that is being told that we're at a pristine bo
         },
       ],
       "_links": {
-        "make-decisions" : { "href" : "./make-decisions" },
+        "curies" :  [{
+           "name": "workflow",
+           "href": "http://TBD/{rel}",
+           "templated": true
+        }],
+        "workflow:make-decisions" : { "href" : "./make-decisions" },
       }
     }
 
@@ -168,4 +174,3 @@ The fields of the `application/vnd.mogsie.workflow.decisions+json` document:
   - work — Describes the work that needs to be done, a Work-order.
     - type: The [type of work](https://github.com/RESTFest/2013-greenville/wiki/Work-order#httpmogsiecom2013workflowmake-chess-move) (a URI)
     - input: An object describing the input required by the type of work
-

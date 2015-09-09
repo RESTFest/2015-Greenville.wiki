@@ -6,3 +6,11 @@ I am eager to take my basic understanding of REST and Hypermedia to the next lev
 |  ------------- | ------------- |
 | **GitHub**  | [merbla](https://github.com/merbla) |
 | **Twitter**  | [matthewerbs](https://twitter.com/matthewerbs) |
+
+
+##Proposed Talks
+| Title        | ??           |  
+| ------------- |-------------| 
+|  *Level* | |
+|  *Abstract* | |
+|  *Slides* | |

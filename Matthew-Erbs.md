@@ -10,7 +10,7 @@ I am eager to take my basic understanding of REST and Hypermedia to the next lev
 
 ##Proposed Talks
 | Title        | ??           |  
-| ------------- |-------------| 
-|  *Level* | |
-|  *Abstract* | |
-|  *Slides* | |
+| :-------------: |-------------| 
+|  **Level** | |
+|  **Abstract** | |
+|  **Slides** | |

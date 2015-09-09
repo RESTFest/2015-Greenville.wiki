@@ -35,6 +35,8 @@ Let's combine our experience and assemble some chapters on "API pitfalls" and/or
 by [James Higginbotham](https://github.com/jhigginbotham)
  - :speech_balloon: [BigBlueHat](http://github.com/BigBlueHat) - I really like where this is headed! What do you think about doing this as an "always on" project related to our Video's Project? Regardless of the Hack Day, I can setup a repo for us all to start doing just what you describe, then we could try and publish the LeanPub book before the end of the year or at the time the next REST Fest is announced. Great thinking, James! :books: 
 
+ - :speech_balloon: [James Higginbotham](https://github.com/jhigginbotham) - I love the idea, Ben - I'm totally up for what you described. It looks like I won't be in until later in the evening Thurs anyway, so if you have something setup then anyone can contribute what they like and I'll be happy to be an editor to pull it all together. We can then see what other topics come up from the Video's Project and discussions over REST Fest and see what else we can pull together by EOY or early next year. 
+
 ##### Open Source Project - Hypermedia Level-up
 Pick an open source project(s) that is super useful, up and coming, or just plain likable.
 Fork it and make it Hypermedia awesome.

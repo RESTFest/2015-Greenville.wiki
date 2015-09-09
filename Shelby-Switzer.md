@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="http://shelbyswitzer.com/images/Shelby-Notion_TeamPhoto.jpg" />
+     <img width="100%" src="http://shelbyswitzer.com/images/Shelby-Notion_TeamPhoto.jpg" />
     </td>
     <td valign="top">
       <p>

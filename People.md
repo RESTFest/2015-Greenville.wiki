@@ -51,3 +51,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Ken Wronkiewicz](Ken-Wronkiewicz)
  1. [Daniel Yokomizo](Daniel-Yokomizo)
  1. [Rouslan Zenetl](Rouslan-Zenetl)
+ 1. [Larry Staton Jr.](Larry-Staton-Jr)

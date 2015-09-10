@@ -79,6 +79,14 @@ If the full proposal is chosen the end result would be:
 
 In the end we should be able to play a good game of chess.  Maybe someone will write a server or supervisor that (when a move has been chosen) uses (creates _work_ for) the [Text-to-Speech](https://github.com/jmrgn/RestFest-HackDay) worker built two years ago to read the moves out loud as they are accepted by the supervisor, perhaps with witty commentary.
 
+Queues
+------
+Very likely, the server component needs to keep the various games apart. Without this, the same client component would (could) be playing both black and white. This isn't necessarily a bad thing, but to make this more real-world, the server will probably have to have a concept of "creating a game", but also to have separate queues of "make a move" work, and ways of connecting games to such queues.
+
+For example, a server might make a queue for "human players" and another queue for "bot players", and when a game is created, it knows to alternate the "work" between these two queues.  The client connectors would then of course have to be set up to service the "human players" queue or "bot players" queue.
+
+To keep things simple for the purpose of this hack day, I propose that servers use Collection+JSON for these queues.
+
 
 Details on the "Supervisor"
 ===========================
@@ -151,6 +159,7 @@ Here is a simple example, the supervisor instructing a "chess playing worker" to
       "decisions": [
         { "type" : "schedule-work",
           "name" : "make-a-move",
+          "queue" : "bots",
           "work" : 
           { "type" : "http://mogsie.com/static/workflow/make-chess-move",
             "input" : {
@@ -171,6 +180,16 @@ The fields of the `application/vnd.mogsie.workflow.decisions+json` document:
   - type — A string, identifying the type of decision
     - schedule-work: Indicates that the recipient should try to get some work done.
   - name — A name given to this piece of work, so that it may be recognised when it's done
+  - queue — A name of a queue to place this work in
   - work — Describes the work that needs to be done, a Work-order.
     - type: The [type of work](https://github.com/RESTFest/2013-greenville/wiki/Work-order#httpmogsiecom2013workflowmake-chess-move) (a URI)
     - input: An object describing the input required by the type of work
+
+
+More on Queues
+--------------
+In this scenario, the previous discussion on queues still holds true, but for a truly generic server, the supervisor would (when scheduling work) would have to be able to control which "queue" work should be placed in, therefore knowing a lot about what type of workers would be servicing each queue.
+
+In this scenario, the supervisor might have a bot play five or six moves, before handing over black or white over to a human.  Or the other way around, two humans might be given work until e.g. a piece is lost by one side, after which a bot takes over.
+
+The services could be composeable, a supervisor might ask two or three (different) bot queues to see what they think should be the next move, and only present two or three of these moves to a human player.  A supervisor might ask two bots and a human, and overrule the human if the bots disagree.  A supervisor could (as a teaching tool) refuse any move (i.e. re-issue the same piece of work) until the human selects the "correct" move.

@@ -1,0 +1,21 @@
+<table>
+  <tr>
+    <td valign="top" width="20%">
+     <img src="https://avatars2.githubusercontent.com/u/200014?v=3&s=460" />
+    </td>
+    <td valign="top">
+      <p>Erik Azar is a Technical Architect on the API Team for <a href="http://www.availity.com/" title="Availity">Availity</a>. In my current role I work as part of a small core team developing Availity's next generation Healthcare REST API platform.
+</p>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><a href="http://twitter.com/eazar">@eazar</a></li>
+        <li><a href="http://erikazar.com/">erikazar.com</a></li>
+        <li><a href="https://medium.com/@eazar">blog</a></li>
+        <li><a href="http://github.com/azare">github.com/azare</a></li>
+        <li><a href="tel:+14259492988">+1.425.949.2988</a></li>
+        <li><a href="mailto:erik.azar-AT-gmail-DOT-COM">erik.azar-AT-gmail-DOT-com</a></li>
+      </ul>    
+    </td>
+  <tr>
+</table>

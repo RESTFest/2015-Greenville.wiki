@@ -23,3 +23,65 @@
     </td>
   <tr>
 </table>
+
+<h3>Proposed Talks</h3>
+<a name="rm3"></a> 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">My toy project and how I've used Atom and Activity Streams.</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Extended talk / Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>
+      If you start with the end goal that people will want to point automated tools like an RSS reader at a site and work backwards, knowing the end goal of an Atom or RSS feed can be used to drive the design of the whole site.
+      <p>
+      Or can it?
+      <p>
+     I'm going to walk though a few aspects of my long-lived personal-CMS project that I did because doing the rational thing of just using WordPress wasn't fun enough
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBA</td>
+  </tr>
+</table>
+
+<a name="rm3"></a> 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Soft skills and <i>n</i> tricks I've used to hack teams</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Extended talk / Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>
+      Software is made of people.  I'm going to talk about a number of tricks I've used over the years to 'hack' problems of culture and people.  I'll talk about the value of group-specific whimsy and why pretty much every project I do from this point forwards needs to have a code-name that's available in beanie-baby form.
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBA</td>
+  </tr>
+</table>

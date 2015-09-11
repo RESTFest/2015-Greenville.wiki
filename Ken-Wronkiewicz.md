@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td valign="top" width="20%">
+    <td valign="top">
      <img src="http://www.wirewd.com/wh/about/pic1/view.jpg" width="333" height="500" />
     </td>
     <td valign="top">

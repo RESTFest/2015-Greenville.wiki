@@ -33,7 +33,7 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="Five-In-Five">Extended talk / Five-In-Five</a></td>
+    <td valign="top">Extended talk / <a href="Five-In-Five">Five-In-Five</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
@@ -66,7 +66,7 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="Five-In-Five">Extended talk / Five-In-Five</a></td>
+    <td valign="top">Extended talk / <a href="Five-In-Five">Five-In-Five</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>

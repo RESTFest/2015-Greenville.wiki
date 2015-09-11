@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     Photo Goes Here
+     <img src="http://www.wirewd.com/wh/about/pic1/view.jpg" width="333" height="500" />
     </td>
     <td valign="top">
       <p>Manager, Software Development

@@ -101,7 +101,7 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-      I'm going to cover a few operational and quality engineering lessons I've learned about running stuff in production when you aren't just building an API but an API that calls other APIs.  Mocks?  What about Mock services or Mock mode services?  
+      I'm going to cover a few operational and quality engineering lessons I've learned about running stuff in production when you aren't just building an API but an API that calls other APIs.  You've heard about Mocks, but what about Mock services or Mock mode services?  Centralized logging is cool, but distributed tracing is cooler.  And what about the the tower of your dependent services toppling?  If you do this right, you can keep a rapid gating build.  If you choose poorly, you can have a multi-day unreliable gating build.
     </td>
   </tr>
   <tr>

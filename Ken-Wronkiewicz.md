@@ -72,7 +72,7 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-      Software is made of people.  I'm going to talk about a number of tricks I've used over the years to 'hack' problems of culture and people.  I'll talk about the value of group-specific whimsy and why pretty much every project I do from this point forwards needs to have a code-name that's available in beanie-baby form.
+      Software is made of people.  I'm going to talk about a number of tricks I've used over the years to 'hack' problems of culture and people.  I'll talk about the value of group-specific whimsy and why pretty much every project I do from this point forwards needs to have a code-name that's available in beanie-baby form.  Also, even though the first rule of Poultry Club is to not talk about Poultry Club, I'll talk about Poultry Club.
     </td>
   </tr>
   <tr>

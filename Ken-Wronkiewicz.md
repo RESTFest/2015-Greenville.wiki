@@ -58,7 +58,7 @@
   </tr>
 </table>
 
-<a name="rm3"></a> 
+<a name="softskills"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
@@ -73,6 +73,35 @@
     <td valign="top">
       <p>
       Software is made of people.  I'm going to talk about a number of tricks I've used over the years to 'hack' problems of culture and people.  I'll talk about the value of group-specific whimsy and why pretty much every project I do from this point forwards needs to have a code-name that's available in beanie-baby form.  Also, even though the first rule of Poultry Club is to not talk about Poultry Club, I'll talk about Poultry Club.
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBA</td>
+  </tr>
+</table>
+
+
+<a name="batches"></a> 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">QE and Ops for orchestrating services</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">Extended Talk / <a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>
+      I'm going to cover a few operational and quality engineering lessons I've learned about running stuff in production when you aren't just building an API but an API that calls other APIs.  Mocks?  What about Mock services or Mock mode services?  
     </td>
   </tr>
   <tr>

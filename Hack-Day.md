@@ -37,6 +37,8 @@ by [James Higginbotham](https://github.com/jhigginbotham)
 
  - :speech_balloon: [James Higginbotham](https://github.com/jhigginbotham) - I love the idea, Ben - I'm totally up for what you described. It looks like I won't be in until later in the evening Thurs anyway, so if you have something setup then anyone can contribute what they like and I'll be happy to be an editor to pull it all together. We can then see what other topics come up from the Video's Project and discussions over REST Fest and see what else we can pull together by EOY or early next year. 
 
+ - :speech_balloon: [James Higginbotham](https://github.com/jhigginbotham) - I just realized what the name of the book should be: "REST Best 2015"
+
 ##### Open Source Project - Hypermedia Level-up
 Pick an open source project(s) that is super useful, up and coming, or just plain likable.
 Fork it and make it Hypermedia awesome.

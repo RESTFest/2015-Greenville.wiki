@@ -57,3 +57,27 @@ My proposal is to allow just that by allowing for "decision making" hypermedia c
 For a full example, we could try to build a "hypermedia chess game" (it's done before) but where the clients know they're playing chess, but the server doesn't.  We might get a repeat of the hypermedia client that didn't know it was playing chess to see some really poor chess games, but also interactive chess games where (in a browser) you hop between chess games at random, playing the "next" move, for black or white. By [Erik Mogensen](Mogsie)
 
  - :speech_balloon: I've *never* been disappointed by anything Mr. Mogensen has suggested/presented! I like chess, so I'm down with this one too! [Ryan MacAwesome](http://github.com/rhynodesigns)
+
+##### [[HAL+Swagger mashup]]
+Slightly different than the idea suggested by [Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret); Swagger is emerging a popular service description language, but in its current form it is not hypermedia aware and arguably WSDL with a JSON face to it. One could imagine creating a new hypermedia type based on swagger that could take leverage existing swagger descriptions and combine it with the the power of hypermedia. 
+
+But why create a new media type one might ask? when there are already well thought out hypermedia types out there like uber, hydra etc. Why not build upon existing standards. Why not build extensions on top of HAL? HAL is that its great for describing resources and relationships. What if it also had support for [describing *actions*](http://stackoverflow.com/questions/24389733/document-hal-links-from-spring-hateoas-with-swagger/26965480#26965480)?. The idea is to augment/extend HAL using a given service description in the swagger dialect.
+
+Things that we can do
+- Brainstorm ideas on how to implement this, [this is something that I suggested a while back](http://stackoverflow.com/questions/24389733/document-hal-links-from-spring-hateoas-with-swagger/26965480#26965480), but I haven't had much bandwidth to pursue it. I also have some notes from chatting with [Mike Amundsen](https://github.com/RESTFest/2015-Greenville/wiki/Mike-Amundsen) a while back.
+- How does one formulate a spec? Get to learn from people who've been there an done that! create a application/swagger+hal+json media type.
+- Take an service (may be the microblogging example from **Restfest** of the past). Start with a swagger description of that service. and describe an *actions* using HAL. For e.g. 
+
+```yaml
+blog post (/posts/1)
+    - links
+      self - (/posts/1 GET)
+      edit - (/posts/1 PUT) // --- describe this using HAL extensions
+```
+
+- Write a client to consume the newly minted media type.
+
+submitted by [Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/Dilip%20Krishnan)
+ 
+
+

@@ -59,11 +59,11 @@ For a full example, we could try to build a "hypermedia chess game" (it's done b
  - :speech_balloon: I've *never* been disappointed by anything Mr. Mogensen has suggested/presented! I like chess, so I'm down with this one too! [Ryan MacAwesome](http://github.com/rhynodesigns)
 
 ##### [[HAL+Swagger mashup]]
-Slightly different than the idea suggested by [Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret); Swagger is emerging a popular service description language, but in its current form it is not hypermedia aware and arguably WSDL with a JSON face to it. One could imagine creating a new hypermedia type based on swagger that could take leverage existing swagger descriptions and combine it with the the power of hypermedia. 
+Slightly different than the idea suggested by [Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret); Swagger is emerging a popular service description language, but in its current form, is not hypermedia aware and is arguably WSDL from the WS-* past with a JSON face to it. One could imagine creating a new hypermedia type based on swagger though that could change that. We could take leverage existing swagger descriptions and combine it with a new hypermedia type. 
 
-But why create a new media type one might ask? when there are already well thought out hypermedia types out there like uber, hydra etc. Why not build upon existing standards. Why not build extensions on top of HAL? HAL is that its great for describing resources and relationships. What if it also had support for [describing *actions*](http://stackoverflow.com/questions/24389733/document-hal-links-from-spring-hateoas-with-swagger/26965480#26965480)?. The idea is to augment/extend HAL using a given service description in the swagger dialect.
+But why create a new media type one might ask? when there are already well thought out hypermedia types out there like uber, hydra etc. Why not build upon existing standards. Why not build extensions on top of HAL? HAL is fairly mature and great for describing resources and relationships. What if it also had support for describing *actions*?. 
 
-Things that we can do
+The idea is to augment/extend HAL using a given service description in the swagger dialect. Things that we can do:
 - Brainstorm ideas on how to implement this, [this is something that I suggested a while back](http://stackoverflow.com/questions/24389733/document-hal-links-from-spring-hateoas-with-swagger/26965480#26965480), but I haven't had much bandwidth to pursue it. I also have some notes from chatting with [Mike Amundsen](https://github.com/RESTFest/2015-Greenville/wiki/Mike-Amundsen) a while back.
 - How does one formulate a spec? Get to learn from people who've been there an done that! create a application/swagger+hal+json media type.
 - Take an service (may be the microblogging example from **Restfest** of the past). Start with a swagger description of that service. and describe an *actions* using HAL. For e.g. 
@@ -79,5 +79,4 @@ blog post (/posts/1)
 
 submitted by [Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/Dilip%20Krishnan)
  
-
 

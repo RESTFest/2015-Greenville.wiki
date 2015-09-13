@@ -24,7 +24,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">TBD</th>
+    <th valign="top" align="left">The Application Semantics Gap</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -34,7 +34,7 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-Yep- this is going to be Abstract.
+Lighting talk on the difference between protocol semantics and applications semantics + why this matters for API driven application development. Will cover REST Semantics, Semantic Web, Content Languages, Description Logic and elements of the communication model developed in the (now disused) FIPA Agent Communication Standard. 
       </p>
     </td>
   </tr>

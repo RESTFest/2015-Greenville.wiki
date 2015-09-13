@@ -24,7 +24,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">The Application Semantics Gap</th>
+    <th valign="top" align="left">The API-Application Semantics Gap</th>
   </tr>
   <tr>
     <th valign="top">Level</th>

@@ -4,7 +4,7 @@
      <img src="https://www.id-conf.com/pics/willmott.jpg" />
     </td>
     <td valign="top">
-      <p>Steven Willmott is the CEO of for <a href="http://3scale.net/" >3scale</a>, and also contributes to <a href="http://www.apisjson.org">APIS.JSON</a>), <a href="http://www.apis.io">APIS.IO</a> and <a href="http://www.apicommons.org">API Commons</a>.
+      <p>Steven Willmott is the CEO of for <a href="http://3scale.net/" >3scale</a>, and also contributes to <a href="http://www.apisjson.org">APIS.JSON</a>, <a href="http://www.apis.io">APIS.IO</a> and <a href="http://www.apicommons.org">API Commons</a>.
 </p>
     </td>
     <td valign="top">

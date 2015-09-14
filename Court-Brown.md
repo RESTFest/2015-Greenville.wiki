@@ -28,7 +28,7 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p>How McClatchy uses CORS to allow for flexibility when sharing content with out sacrificing security.</p>
+      <p>How McClatchy uses CORS to allow for flexibility when sharing content without sacrificing security.</p>
     </td>
   </tr>
   <tr>

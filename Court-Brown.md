@@ -1,0 +1,38 @@
+<table>
+  <tr>
+    <td valign="top" width="20%">
+     <img src="" />
+    </td>
+    <td valign="top">
+      <p>A developer at McClatchy</p>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><a href="mailto:cb@mcclatchy.com">cb@mcclatchy.com</a></li>
+      </ul>    
+    </td>
+  <tr>
+</table>
+
+<h3>Proposed Talks</h3>
+<a name="short-talk"></a> 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">A CORS Case Study</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>How McClatchy uses CORS to allow for flexibility when sharing content with out sacrificing security.</p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr>
+</table>

@@ -10,7 +10,7 @@ The Web where you want it with help from PouchDB, CouchDB, Vue.js, HTML5 App Cac
 
 #### Highlighting Annotation
 
-Web Annotation is back! Again!! A quick history of web annotation and the new Web Annotation spec at the W3C.
+Web Annotation is back! Again!! A quick history of web annotation and the new [Web Annotation spec at the W3C](http://www.w3.org/TR/annotation-model/).
 
 #### HTTP Heresy
 

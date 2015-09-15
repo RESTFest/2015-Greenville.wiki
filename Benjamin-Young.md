@@ -6,11 +6,15 @@ Developer Advocate at [Hypothes.is](http://hypothes.is). Working to [bring Annot
 
 The Web where you want it with help from PouchDB, CouchDB, Vue.js, HTML5 App Cache, and a pretty diagram.
 
-### 5-in-5 Talk Ideas
+### Session Talk Idea
 
 #### Highlighting Annotation
 
 Web Annotation is back! Again!! A quick history of web annotation and the new [Web Annotation spec at the W3C](http://www.w3.org/TR/annotation-model/).
+
+The Web Annotation Data Model can be serialized in JSON-LD. The protocol (still in early stages) is using some ActivityStreams 2.0 stuff (or is planned to) for collections and paging. It also uses the Linked Data Platform for CRUD operations--for which I have [very early code built](http://github.com/bigbluehat/ldp-on-couchdb) on Apache CouchDB...'cause that's how I roll. :wink:
+
+### 5-in-5 Talk Ideas
 
 #### HTTP Heresy
 

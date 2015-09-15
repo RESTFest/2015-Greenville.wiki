@@ -14,4 +14,4 @@ Web Annotation is back! Again!! A quick history of web annotation and the new We
 
 #### HTTP Heresy
 
-LINK/UNLINK and curl -X GET http://byoung@bigbluehat.com/ My yearly "misuse" of specs talk...for the new folks. :wink:
+LINK/UNLINK ([relify.com](http://relify.com/)) and curl -X GET http://byoung@bigbluehat.com/ ([userinfo.me](http://userinfo.me/)) - My yearly "misuse" of specs talk...for the new folks. :wink:

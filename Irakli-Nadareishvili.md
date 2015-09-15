@@ -21,16 +21,16 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">Client-Optimized Resource Representations in APIs</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="Five-In-Five">Five-In-Five</a>) 
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a> 
     </td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">
+    <td valign="top">When we build resource representations in our APIs, we ought to think about the types of clients that will be consuming our APIs, and their preferences. Due to the obvious constraints, a mobile client won't appreciate the same rich response payload that your enterprise partner's server-side system may request. Tailoring responses for different kinds of clients is key to API usability. There are good ways of doing it and lesser ways of achieving the same. I will show-case an approach that has certain advantages and will try to explain those advantages.
     </td>
   </tr>
   <tr>

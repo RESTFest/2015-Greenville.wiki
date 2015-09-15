@@ -14,10 +14,10 @@ Example StackDay topics:
 
 ### This Year's StackDay Talks:
 
- * **Shelby Switzer** – [API-in-a-Box](https://github.com/switzersc/api-in-a-box): Civic hacking with hypermedia API containers
- * **Mike Amundsen** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)
- * **Arnaud Lauret** - A demo of Swagger definition customization with [Vendor Extensions](http://swagger.io/specification/#vendorExtensions) and render with Swagger editor and Swagger UI
- * **Erik Mogensen** — Show off how OpenSearch can be used to allow clients to discover search facets using "hypermedia"
- * **Eric Oestrich** - [Kubernetes](http://kubernetes.io/) and [Docker](https://www.docker.com/), how they help with deploying your fancy hypermedia application
+ * **[Shelby Switzer](https://github.com/RESTFest/2015-Greenville/wiki/Shelby-Switzer)** – [API-in-a-Box](https://github.com/switzersc/api-in-a-box): Civic hacking with hypermedia API containers
+ * **[Mike Amundsen](https://github.com/RESTFest/2015-Greenville/wiki/Mike-Amundsen)** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)
+ * **[Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret)** - A demo of Swagger definition customization with [Vendor Extensions](http://swagger.io/specification/#vendorExtensions) and render with Swagger editor and Swagger UI
+ * **[Erik Mogensen](https://github.com/RESTFest/2015-Greenville/wiki/Mogsie)** — Show off how OpenSearch can be used to allow clients to discover search facets using "hypermedia"
+ * **[Eric Oestrich](https://github.com/RESTFest/2015-Greenville/wiki/Eric-Oestrich)** - [Kubernetes](http://kubernetes.io/) and [Docker](https://www.docker.com/), how they help with deploying your fancy hypermedia application
  * **[Bonnie Mattson](https://github.com/RESTFest/2015-Greenville/wiki/Bonnie-Mattson)** - ...
  * **Mehdi Medjaoui** - ...

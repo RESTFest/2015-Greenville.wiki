@@ -54,3 +54,4 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Andrew Lau](Andrew-Lau)
  1. [Tom Long](Tom-Long)
  1. [Brad Hart](Brad-Hart)
+ 1. [Mehdi Medjaoui](https://github.com/RESTFest/2015-Greenville/wiki/Mehdi-Medjaoui)

@@ -19,6 +19,6 @@ Example StackDay topics:
  * **[Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret)** - A demo of Swagger definition customization with [Vendor Extensions](http://swagger.io/specification/#vendorExtensions) and render with Swagger editor and Swagger UI
  * **[Erik Mogensen](https://github.com/RESTFest/2015-Greenville/wiki/Mogsie)** — Show off how OpenSearch can be used to allow clients to discover search facets using "hypermedia"
  * **[Eric Oestrich](https://github.com/RESTFest/2015-Greenville/wiki/Eric-Oestrich)** - [Kubernetes](http://kubernetes.io/) and [Docker](https://www.docker.com/), how they help with deploying your fancy hypermedia application
- * **[Bonnie Mattson](https://github.com/RESTFest/2015-Greenville/wiki/Bonnie-Mattson)** - ...
+ * **[Bonnie Mattson](https://github.com/RESTFest/2015-Greenville/wiki/Bonnie-Mattson)** - Monolith to Microservices- the evolution of [Context.io](https://context.io/) 
  * **[Mehdi Medjaoui](https://github.com/RESTFest/2015-Greenville/wiki/Mehdi-Medjaoui)** - ...
  * **[Benjamin Young](https://github.com/RESTFest/2015-Greenville/wiki/Benjamin-Young)** - (if time) Decentralized Document Delivery - the Web where you want it with help from PouchDB, CouchDB, Vue.js, HTML5 App Cache, and a pretty diagram.

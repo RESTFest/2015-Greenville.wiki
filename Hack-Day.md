@@ -86,7 +86,7 @@ Trying to finish UBER Hypermedia server for Go Fish card game
 1. Github Page: <https://github.com/apiacademy/cardgame-srvc-arbiter>
 1. Alpha version of the server: <http://academy.messages.io:5000/>
 
-submitted by Irakli Nadareishvili
+submitted by: [Irakli Nadareishvili](http://github.com/inadarei)
 
 ##### [[UBER Javascript Client]]
 
@@ -94,4 +94,4 @@ It's mostly Node.js-oriented now. Trying to make it front-end Javascript
 
 1. Github Page: <http://jsclient.uberhypermedia.org/>
 
-submitted by Irakli Nadareishvili
+submitted by [Irakli Nadareishvili](http://github.com/inadarei)

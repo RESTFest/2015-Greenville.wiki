@@ -9,7 +9,9 @@ Supported media types are:
  * application/vnd.collection+sjon
  * application/vnd.siren+json
 
-**service/exapmle repo: https://github.com/RESTFest/ndcoslo2015**
+**service/example repo: https://github.com/RESTFest/ndcoslo2015**
+
+_NOTE: Example SPA client code can be found in the repo in the /files/ subfolder_
 
 
 ###Goal

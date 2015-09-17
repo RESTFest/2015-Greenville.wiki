@@ -13,8 +13,8 @@ Together with Tom Long, we are creating a startup aiming to create a platform fo
     </td>
     <td valign="top">
       <ul>
-        [Game Design Portfolio](http://blhart.net)
-        [LinkedIn](http://www.linkedin.com/pub/brad-hart/47/153/21/)
+        <a href='http://blhart.net'>GD Portfolio</a>
+<a href='http://www.linkedin.com/pub/brad-hart/47/153/21/'>LinkedIn</a>
       </ul>    
     </td>
   <tr>

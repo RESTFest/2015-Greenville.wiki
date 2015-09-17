@@ -22,3 +22,4 @@ Example StackDay topics:
  * **[Bonnie Mattson](https://github.com/RESTFest/2015-Greenville/wiki/Bonnie-Mattson)** - Monolith to Microservices- the evolution of [Context.io](https://context.io/) 
  * **[Mehdi Medjaoui](https://github.com/RESTFest/2015-Greenville/wiki/Mehdi-Medjaoui)** - ...
  * **[Benjamin Young](https://github.com/RESTFest/2015-Greenville/wiki/Benjamin-Young)** - (if time) Decentralized Document Delivery - the Web where you want it with help from PouchDB, CouchDB, Vue.js, HTML5 App Cache, and a pretty diagram.
+ * **[Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/Dilip-Krishnan)** - (if time) Demo of [springfox](http://springfox.io). How to easily provide documentation for your spring-mvc services.

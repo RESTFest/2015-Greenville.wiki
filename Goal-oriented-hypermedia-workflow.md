@@ -4,3 +4,5 @@ Sample use cases
 
 * Attending an event
 * Purchasing a house
+
+[a potential domain model] 

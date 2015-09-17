@@ -79,6 +79,7 @@
 <ul>
 <li>Court Brown -- 2:00</li>
 <li>Andrus Adamchik -- 2:15</li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Daniel-Yokomizo">Daniel Yokomizo</a> -- </li>
 <li>Person</li>
 </ul>
 </div>

@@ -81,4 +81,16 @@ submitted by [Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/D
  
 ##### [[Go Fish Cardgame Server - Hypermedia]]
 
+Trying to finish UBER Hypermedia server for Go Fish card game
+
 1. Github Page: <https://github.com/apiacademy/cardgame-srvc-arbiter>
+
+submitted by Irakli Nadareishvili
+
+##### [[UBER Javascript Client]]
+
+It's mostly Node.js-oriented now. Trying to make it front-end Javascript
+
+1. Github Page: <http://jsclient.uberhypermedia.org/>
+
+submitted by Irakli Nadareishvili

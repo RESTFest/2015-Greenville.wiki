@@ -129,7 +129,7 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-      A few of us were chatting during the hackathon about radioactive data and how to make important details like passwords visible as first-class parts of the API but without exposing them to users.
+      A few of us were chatting during the hackathon about radioactive data and how to make important details like passwords visible as first-class parts of the API but without exposing them to users.  Most importantly, I want to talk about why you want to think about this before it's actually a problem.
     </td>
   </tr>
   <tr>

@@ -23,4 +23,4 @@ Example StackDay topics:
  * **[Mehdi Medjaoui](https://github.com/RESTFest/2015-Greenville/wiki/Mehdi-Medjaoui)** - ...
  * **[Benjamin Young](https://github.com/RESTFest/2015-Greenville/wiki/Benjamin-Young)** - (if time) Decentralized Document Delivery - the Web where you want it with help from PouchDB, CouchDB, Vue.js, HTML5 App Cache, and a pretty diagram.
  * **[Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/Dilip-Krishnan)** - (if time) Demo of [springfox](http://springfox.io). How to easily provide documentation for your spring-mvc services.
- * **[Glenn Block](https://github.com/RESTFest/2015-Greenville/wiki/Glenn-Block)** - A high throughput API for receiving application events in Splunk.
+ * **[Glenn Block](https://github.com/RESTFest/2015-Greenville/wiki/Glenn-Block)** - A high throughput API for receiving application events in [Splunk] (https://dev.splunk.com)

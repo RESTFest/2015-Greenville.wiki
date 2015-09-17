@@ -48,6 +48,33 @@
    </td>
   </tr>
 </table>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">What data can you put in JWT context to describe context?</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">
+       <a href="Five-In-Five">Five-In-Five</a> 
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">Starting to work with JWT tokens and wondering if they can be used to pass some data about context to avoid sharing too much knowledge between different components. For exemple an internal component dealing with categorizing a bank account's transactions. A user can only get transaction for an account he owns. But we don't that this component has to deal directly with who owns which accounts. Would it be a good idea to pass the accounts own by the user in the JWT token.
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">
+   </td>
+  </tr>
+</table>
 <!--
 <table>
   <tr>

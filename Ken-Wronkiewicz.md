@@ -114,3 +114,31 @@
     <td valign="top">TBA</td>
   </tr>
 </table>
+
+<a name="radioactive"></a> 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Radioactive Data and your API</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>
+      A few of us were chatting during the hackathon about radioactive data and how to make important details like passwords visible as first-class parts of the API but without exposing them to users.
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBA</td>
+  </tr>
+</table>

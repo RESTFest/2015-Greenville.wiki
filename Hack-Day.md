@@ -79,4 +79,6 @@ blog post (/posts/1)
 
 submitted by [Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/Dilip%20Krishnan)
  
+##### [[Go Fish Cardgame Server - Hypermedia]]
 
+1. Github Page: <https://github.com/apiacademy/cardgame-srvc-arbiter>

@@ -29,7 +29,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [Ryan McAllan](Ryan-McAllan)
  1. [Dave Goldberg](Dave-Goldberg)
  1. [Ben Longden](Ben-Longden)
- 1. [James Snell](James-Snell)
+ 1. [James M Snell](James-M-Snell)
  1. [Leonard Richardson](Leonard-Richardson)
  1. [Dilip Krishnan](Dilip Krishnan)
  1. [Mayank Gupta](Mayank Gupta)

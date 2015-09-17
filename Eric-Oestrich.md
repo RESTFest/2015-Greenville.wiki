@@ -13,3 +13,27 @@
     </td>
   <tr>
 </table>
+
+<h3>Proposed Talk</h3>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Kubernetes and Docker</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">Extended</td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">Kubernetes and Docker, how they help with deploying your fancy hypermedia application</td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top"></td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr>
+</table>

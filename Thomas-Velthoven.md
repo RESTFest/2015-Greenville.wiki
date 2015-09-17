@@ -3,6 +3,8 @@
 ![Me](https://s.gravatar.com/avatar/da953115f7504cc80d3370588c149ad2?s=80)
 > thomas-AT-velthoven-DOT-no
 
+[my laptop at the event](restfest.velthoven.no)
+
 I have been a programmer since I was 24 in 1986 and have been doing Internet stuff professionally and passionately since it became available to me in the 90's.
 
 I have worked in factory automation, recruitment, newspaper publishing and finance. 

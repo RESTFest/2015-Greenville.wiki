@@ -1,5 +1,6 @@
 _A RESTFest HackDay Proposal_
 
+**service/exapmle repo: https://github.com/RESTFest/ndcoslo2015**
 ###Goal
 Everyone builds their own (singly or in teams) generic Hypermedia Client. These client apps SHOULD be usable for any services (existing or future) that support hypermedia responses.
 

@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img width="100%" src="http://i.imgur.com/hDjVRJP.jpg" />
+     <img width="100%" src="http://i.imgur.com/hDjVRJP.jpg?1" />
     </td>
     <td valign="top">
       <p>

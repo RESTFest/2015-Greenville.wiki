@@ -4,7 +4,7 @@
      <img src="" />
     </td>
     <td valign="top">
-      <p>I am a developer at McClatchy and work mostly in Java at the moment. If I had to describe my role at McClatchy then it would be "general handyman".</p>
+      <p>I am a developer at McClatchy and work mostly in Java at the moment..</p>
     </td>
     <td valign="top">
       <ul>

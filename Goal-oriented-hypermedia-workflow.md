@@ -5,16 +5,16 @@ Sample use cases
 * Attending an event
 * Purchasing a house
 
-candidate domain model
+# candidate domain model
 
 planning -> bookings
 reconsiliation -> transitions
 
-Goal/State
-  need
-    preference
-      policy
-    requirement
+-Goal/State
+  - need
+    - preference
+      - policy
+    - requirement
 
 planning:
   Advice

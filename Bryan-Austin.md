@@ -1,17 +1,17 @@
 Developer with McClatchy in Raleigh, NC.
 
-Primary languages:
+## Primary languages:
 * Python
 * Go
 
-Development areas:
+## Development areas:
 * Back-end services
 * Tooling
 * Flash/ActionScript rehabilitation
 
-Key attributes:
+## Key attributes:
 * Awesome
 * Sometimes funny
 
-Rest fest objectives:
+## Rest fest objectives:
 * Expand my mind

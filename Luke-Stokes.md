@@ -23,6 +23,9 @@ When I'm not coding, I enjoy reading, watching movies, playing disc golf, talkin
     </td>
   </tr>
 </table>
+<h3>Hey! Want to play with a sandbox Hypermedia API?</h3>
+
+Check out our sandbox: <a href="https://api-sandbox.foxycart.com">https://api-sandbox.foxycart.com</a>. I'd love to hear any feedback you have.
 
 <h3>5 in 5 Talk</h3>
 <table>

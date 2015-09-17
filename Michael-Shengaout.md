@@ -1,0 +1,1 @@
+Misha is a Technical Architect at XL Catlin insurance company. He is responsible for solving problems and looks to learn about the RESTful solution stack and what it can do at his workspace.

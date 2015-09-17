@@ -46,3 +46,4 @@
    * [Read about Unconferences](wiki/Unconference)
    * [How Do I Sign Up for RESTFest?](wiki/Sign-Up)
  * [RESTFest Reading List](wiki/reading-list)
+ * IRC - #restfest on irc.freenode.net

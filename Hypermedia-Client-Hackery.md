@@ -11,6 +11,8 @@ Supported media types are:
 
 **service/example repo: https://github.com/RESTFest/ndcoslo2015**
 
+ * CJ JSON Schema: https://github.com/mamund/collection-json/blob/master/schema/collection%2Bjson.json
+
 _NOTE: Example SPA client code can be found in the repo in the /files/ subfolder_
 
 

@@ -77,7 +77,7 @@
 <div>
 
 <ul>
-<li>Court Brown (If you want me somewhere else then just move me)</li>
+<li>Court Brown -- 2:00</li>
 <li>Person</li>
 </ul>
 </div>

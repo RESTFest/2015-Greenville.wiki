@@ -78,6 +78,7 @@
 <li>Larry Staton Jr.</li>
 <li>Leonard Richardson</li>
 <li>Irakli Nadareishvili</li>
+<li>John Wessel</li>
 </ul>
 </div>
 </td>

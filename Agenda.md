@@ -2,10 +2,7 @@
 <div id="ddcol_0" class="contentcol page-3 col_main">
 	<div id="dditem_126" class="item html 27">
 		<a id="ddlink_126"></a>
-		<h3 class="ddheader">Thursday - Hack Day</h3>
-
-
-<table style="width: 95%;" border="0">
+		<h3 class="ddheader">Thursday - Hack Day</h3><table style="width: 95%;" border="0">
 <tbody>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8 AM</td>
@@ -45,8 +42,6 @@
 	<div id="dditem_127" class="item html 26">
 		<a id="ddlink_127"></a>
 		<h3 class="ddheader">Friday - Stack Demo Day & Main Event</h3>
-
-
 <p>REST and Hypermedia APIs are made up of many moving parts, and often those get overlooked or undervalued. We wanted to give developers and API designers the chance to pitch and explain their approaches.</p>
 <table style="width: 95%;" border="0">
 <tbody>
@@ -156,8 +151,7 @@
 			</div>
 	<div id="dditem_128" class="item html 5">
 		<a id="ddlink_128"></a>
-		<h3 class="ddheader">Saturday - Main Conference</h3>
-<table style="width: 95%;" border="0">
+		<h3 class="ddheader">Saturday - Main Conference</h3><table style="width: 95%;" border="0">
 <tbody>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8AM-5PM</td>

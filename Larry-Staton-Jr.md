@@ -41,6 +41,7 @@ In this talk, I'll introduce a tool that we borrowed from Cognitect called ADRs 
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
+        <a href="http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions">Documenting Architecture Decisions</a>
     </td>
   </tr>
   <tr>

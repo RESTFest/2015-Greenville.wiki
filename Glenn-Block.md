@@ -25,7 +25,7 @@
   <tr>
     <th valign="top">Title</th>
     <td valign="top" align="left">
-Building a REPL for Big Data in node
+Building a REPL for API consumption in node
     </td>
   </tr>
   <tr>

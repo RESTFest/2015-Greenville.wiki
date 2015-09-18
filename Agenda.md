@@ -77,6 +77,7 @@
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Daniel-Yokomizo">Daniel Yokomizo</a> -- </li>
 <li>Larry Staton Jr.</li>
 <li>Leonard Richardson</li>
+<li>Irakli Nadareishvili</li>
 </ul>
 </div>
 </td>
@@ -94,7 +95,6 @@
 <li>Matthew Erbs</li>
 <li>Anya Stettler</li>
 <li>Luke Stokes</li>
-<li>Irakli Nadareishvili</li>
 </ul>
 </div>
 <div>

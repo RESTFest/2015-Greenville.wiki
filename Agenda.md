@@ -94,7 +94,7 @@
 <li>Matthew Erbs</li>
 <li>Anya Stettler</li>
 <li>Luke Stokes</li>
-</ul<
+</ul>
 </div>
 <div>
 </div>
@@ -187,12 +187,9 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:45-10:45</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Morning FiveInFive Talks</strong> (about 6)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
-<br />
-<br/>
-<br/>
-<br/>
-<br/>
-<br />
+<ul>
+<li>Jakub Nesetril</li>
+</ul>
 </td>
 </tr>
 <tr>

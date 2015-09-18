@@ -31,16 +31,18 @@ Check out our sandbox: <a href="https://api-sandbox.foxycart.com">https://api-sa
 <table>
   <tr>
     <th valign="top" width="100px">Title</th>
-    <th valign="top" align="left">TBD</th>
+    <th valign="top" align="left">How Much Training
+Should We Give?
+</th>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-Not sure yet... might just do a quick example of how we're eating our own dogfood to use our hypermedia-api to build out our admin.
+As API and application developers, what mechanism should we use to determine an appropriate level of training our potential users should take on and what level should we provide for them?
     </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top">https://docs.google.com/presentation/d/1ASjY2snjKaUZlJZlASo_Ehtj-pFCrfjlzD-GVIx2HuQ/edit?usp=sharing</td>
   </tr>
 </table>

@@ -94,6 +94,7 @@
 <li>Matthew Erbs</li>
 <li>Anya Stettler</li>
 <li>Luke Stokes</li>
+<li>Irakli Nadareishvili</li>
 </ul>
 </div>
 <div>

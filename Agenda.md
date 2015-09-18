@@ -145,11 +145,6 @@
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">8:30-????</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">Hack Room Pitches &amp; Hacking<strong>&#160;</strong></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">&#160;</td>
-</tr>
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">8:30-????</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Table top games &amp; Indie Film</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">&#160;</td>
 </tr>
@@ -160,11 +155,6 @@
 		<a id="ddlink_128"></a>
 		<h3 class="ddheader">Saturday - Main Conference</h3><table style="width: 95%;" border="0">
 <tbody>
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8AM-5PM</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle" width="300"><em><a href="/schedule/hack_rooms">Hack  Rooms</a> open all day</em></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><em><a href="/schedule/hack_rooms"></a></em></td>
-</tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>

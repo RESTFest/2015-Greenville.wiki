@@ -17,6 +17,7 @@ add your name a a title here.*
 
 ####On Deck:
  * **[Jonathan Robie](https://github.com/RESTFest/2015-Greenville/wiki/Jonathan-Robie)** - RAML Talk 
+ * **[Irakli Nadareishvili](https://github.com/RESTFest/2015-Greenville/wiki/Irakli-Nadareishvili)** - Node Bootstrap – building properly-structured Node projects (among other things: for APIs).
 
 ####Not Presented:
  

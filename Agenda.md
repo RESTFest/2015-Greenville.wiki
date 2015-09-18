@@ -96,6 +96,7 @@
 <li>Anya Stettler</li>
 <li>Luke Stokes</li>
 <li>Erik Azar</li>
+<li>Chuck Gabriel</li>
 </ul>
 </div>
 <div>
@@ -210,7 +211,6 @@
 <li>Ed Moore</li>
 <li>Chris Reising</li>
 <li>Josh Johnson</li>
-<li>Dilip Krishnan</li>
 </ul>
 <br/>
 <br/>

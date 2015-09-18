@@ -32,7 +32,7 @@
      * [Keynote Friday](wiki/Keynote)
      * [Game Night](wiki/Game-Night)
    * Saturday
-     * [Talk Day Saturday](wiki/Talks)
+     * [Talk Day Saturday](wiki/Agenda)
      * [Closing Celebration](wiki/Closing-Celebration)
  * [Travel](wiki/Travel)
    * [Airports](wiki/airports)

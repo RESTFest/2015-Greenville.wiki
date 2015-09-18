@@ -78,7 +78,6 @@
 <li>Larry Staton Jr.</li>
 <li>Leonard Richardson</li>
 <li>Irakli Nadareishvili</li>
-<li>Erik Azar</li>
 </ul>
 </div>
 </td>
@@ -96,6 +95,7 @@
 <li>Matthew Erbs</li>
 <li>Anya Stettler</li>
 <li>Luke Stokes</li>
+<li>Erik Azar</li>
 </ul>
 </div>
 <div>

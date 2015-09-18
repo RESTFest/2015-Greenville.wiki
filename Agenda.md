@@ -217,6 +217,7 @@
 <li>Ed Moore</li>
 <li>Chris Reising</li>
 <li>Josh Johnson</li>
+<li>James Snell</li>
 </ul>
 <br/>
 <br/>

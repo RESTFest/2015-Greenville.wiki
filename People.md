@@ -4,54 +4,54 @@ _NOTE: If you're attending and your name is not here, add it!_
 
 
  1. [[Mike Amundsen]]
- 1. -[Benjamin Young]]
+ 1. [[Benjamin Young]]
  1. ~~[[Darrel Miller]]~~ :-(
  1. [[Jonathan Robie]]
- 1. [Arnaud Lauret](Arnaud-Lauret)
- 1. [Glenn Block](Glenn-Block)
- 1. [Ronnie Mitra](Ronnie-Mitra)
- 1. [Shelby Switzer](Shelby-Switzer)
- 1. [Brian Sletten](Brian-Sletten)
- 1. [Irakli Nadareishvili](Irakli-Nadareishvili)
- 1. [Thomas Velthoven](Thomas-Velthoven)
- 1. [Erik Azar](Erik-Azar)
- 1. [Michael Shengaout](Michael-Shengaout)
- 1. [John Wessel](John-Wessel)
- 1. [Andrus Adamchik](Andrus-Adamchik)
- 1. [Stephen Ward](Stephen-Ward)
- 1. [Brian Mulloy](Brian-Mulloy)
- 1. [Anya Stettler](Anya-Stettler)
- 1. [Eric Oestrich](Eric-Oestrich)
- 1. [Emmanuel Paraskakis](Emmanuel-Paraskakis)
- 1. [Jakub Nesetril](Jakub-Nesetril)
- 1. [Todd Fredrich](Todd-Fredrich)
- 1. [Chris Woodruff](Chris-Woodruff)
- 1. [Ryan McAllan](Ryan-McAllan)
- 1. [Dave Goldberg](Dave-Goldberg)
- 1. [Ben Longden](Ben-Longden)
- 1. [James M Snell](James-M-Snell)
- 1. [Leonard Richardson](Leonard-Richardson)
- 1. [Dilip Krishnan](Dilip Krishnan)
- 1. [Mayank Gupta](Mayank Gupta)
- 1. [James Higginbotham](James Higginbotham)
- 1. [Matthew Erbs](Matthew-Erbs)
- 1. [Erik Mogensen](Mogsie)
- 1. [Michael Ottoson](Michael-Ottoson)
- 1. [Bryan Austin](Bryan-Austin)
- 1. [Court Brown](Court-Brown)
- 1. [Keith Casey](Keith-Casey)
- 1. [Joshua Johnson](Joshua-Johnson)
- 1. [Eli Knebel](Eli-Knebel)
- 1. [Bonnie Mattson](Bonnie-Mattson)
- 1. [Edward Moore](Edward-Moore)
- 1. [Christopher Reising](Christopher-Reising)
- 1. [Luke Stokes](Luke-Stokes)
- 1. [Ken Wronkiewicz](Ken-Wronkiewicz)
- 1. [Daniel Yokomizo](Daniel-Yokomizo)
- 1. [Rouslan Zenetl](Rouslan-Zenetl)
- 1. [Larry Staton Jr.](Larry-Staton-Jr)
- 1. [Steven Willmott](Steven-Willmott)
- 1. [Andrew Lau](Andrew-Lau)
- 1. [Tom Long](Tom-Long)
- 1. [Brad Hart](Brad-Hart)
+ 1. [[Arnaud Lauret]]
+ 1. [[Glenn Block]]
+ 1. [[Ronnie Mitra]]
+ 1. [[Shelby Switzer]]
+ 1. [[Brian Sletten]]
+ 1. [[Irakli Nadareishvili]]
+ 1. [[Thomas Velthoven]]
+ 1. [[Erik Azar]]
+ 1. [[Michael Shengaout]]
+ 1. [[John Wessel]]
+ 1. [[Andrus Adamchik]]
+ 1. [[Stephen Ward]]
+ 1. [[Brian Mulloy]]
+ 1. [[Anya Stettler]]
+ 1. [[Eric Oestrich]]
+ 1. [[Emmanuel Paraskakis]]
+ 1. [[Jakub Nesetril]]
+ 1. [[Todd Fredrich]]
+ 1. [[Chris Woodruff]]
+ 1. [[Ryan McAllan]]
+ 1. [[Dave Goldberg]]
+ 1. [[Ben Longden]]
+ 1. [[James M Snell]]
+ 1. [[Leonard Richardson]]
+ 1. [[Dilip Krishnan]]
+ 1. [[Mayank Gupta]]
+ 1. [[James Higginbotham]]
+ 1. [[Matthew Erbs]]
+ 1. [[Erik Mogensen]]
+ 1. [[Michael Ottoson]]
+ 1. [[Bryan Austin]]
+ 1. [[Court Brown]]
+ 1. ~~[[Keith Casey]]~~ :frowning: 
+ 1. [[Joshua Johnson]]
+ 1. [[Eli Knebel]]
+ 1. [[Bonnie Mattson]]
+ 1. [[Edward Moore]]
+ 1. [[Christopher Reising]]
+ 1. [[Luke Stokes]]
+ 1. [[Ken Wronkiewicz]]
+ 1. [[Daniel Yokomizo]]
+ 1. [[Rouslan Zenetl]]
+ 1. [[Larry Staton Jr.]]
+ 1. [[Steven Willmott]]
+ 1. [[Andrew Lau]]
+ 1. [[Tom Long]]
+ 1. [[Brad Hart]]
  1. [[Mehdi Medjaoui]]

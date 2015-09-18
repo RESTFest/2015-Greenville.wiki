@@ -14,13 +14,21 @@ Example StackDay topics:
 
 ### This Year's StackDay Talks:
 
- * **[Shelby Switzer](https://github.com/RESTFest/2015-Greenville/wiki/Shelby-Switzer)** – [API-in-a-Box](https://github.com/switzersc/api-in-a-box): Civic hacking with hypermedia API containers
- * **[Mike Amundsen](https://github.com/RESTFest/2015-Greenville/wiki/Mike-Amundsen)** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)
- * **[Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret)** - A demo of Swagger definition customization with [Vendor Extensions](http://swagger.io/specification/#vendorExtensions) and render with Swagger editor and Swagger UI
+####Presented:
+
  * **[Erik Mogensen](https://github.com/RESTFest/2015-Greenville/wiki/Mogsie)** — Show off how OpenSearch can be used to allow clients to discover search facets using "hypermedia"
+ * **[Glenn Block](https://github.com/RESTFest/2015-Greenville/wiki/Glenn-Block)** - A high throughput API for receiving application events in [Splunk] (https://dev.splunk.com) 
+
+####On Deck:
+
+ * **[Shelby Switzer](https://github.com/RESTFest/2015-Greenville/wiki/Shelby-Switzer)** – [API-in-a-Box](https://github.com/switzersc/api-in-a-box): Civic hacking with hypermedia API containers
+ * **[Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret)** - A demo of Swagger definition customization with [Vendor Extensions](http://swagger.io/specification/#vendorExtensions) and render with Swagger editor and Swagger UI
  * **[Eric Oestrich](https://github.com/RESTFest/2015-Greenville/wiki/Eric-Oestrich)** - [Kubernetes](http://kubernetes.io/) and [Docker](https://www.docker.com/), how they help with deploying your fancy hypermedia application
  * **[Bonnie Mattson](https://github.com/RESTFest/2015-Greenville/wiki/Bonnie-Mattson)** - Monolith to Microservices- the evolution of [Context.io](https://context.io/) 
  * **[Mehdi Medjaoui](https://github.com/RESTFest/2015-Greenville/wiki/Mehdi-Medjaoui)** - ...
+
+####Not Presented:
+ 
  * **[Benjamin Young](https://github.com/RESTFest/2015-Greenville/wiki/Benjamin-Young)** - (if time) Decentralized Document Delivery - the Web where you want it with help from PouchDB, CouchDB, Vue.js, HTML5 App Cache, and a pretty diagram.
+ * **[Mike Amundsen](https://github.com/RESTFest/2015-Greenville/wiki/Mike-Amundsen)** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)
  * **[Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/Dilip-Krishnan)** - (if time) Demo of [springfox](http://springfox.io). How to easily provide documentation for your spring-mvc services.
- * **[Glenn Block](https://github.com/RESTFest/2015-Greenville/wiki/Glenn-Block)** - A high throughput API for receiving application events in [Splunk] (https://dev.splunk.com)

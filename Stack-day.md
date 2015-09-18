@@ -3,15 +3,6 @@
 *If you've got a tool, framework, or library you want to show the group, 
 add your name a a title here.*
 
-### What is StackDay?
-StackDay talks are usually 30mins in length. This is a time to do a demo, talk about why you like the library/framework/tool, etc. and generally show it off to the group. 
-
-Example StackDay topics:
- * "Here's a cool tool I created to make it easy/better to do X"
- * "I discovered this cool library recently and it lets me do Y"
- * "You probably know about framework Z, but did you know it can also be used to W?"
- * "Here's a cool demo!"
-
 ### This Year's StackDay Talks:
 
 ####Presented:
@@ -32,3 +23,13 @@ Example StackDay topics:
  * **[Mike Amundsen](https://github.com/RESTFest/2015-Greenville/wiki/Mike-Amundsen)** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)
  * **[Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/Dilip-Krishnan)** - (if time) Demo of [springfox](http://springfox.io). How to easily provide documentation for your spring-mvc services.
  * **[Mehdi Medjaoui](https://github.com/RESTFest/2015-Greenville/wiki/Mehdi-Medjaoui)** - ...
+
+### What is StackDay?
+StackDay talks are usually 30mins in length. This is a time to do a demo, talk about why you like the library/framework/tool, etc. and generally show it off to the group. 
+
+Example StackDay topics:
+ * "Here's a cool tool I created to make it easy/better to do X"
+ * "I discovered this cool library recently and it lets me do Y"
+ * "You probably know about framework Z, but did you know it can also be used to W?"
+ * "Here's a cool demo!"
+

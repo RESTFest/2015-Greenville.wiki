@@ -96,7 +96,6 @@
 <li>Anya Stettler</li>
 <li>Luke Stokes</li>
 <li>Erik Azar</li>
-<li>Chuck Gabriel</li>
 </ul>
 </div>
 <div>
@@ -193,6 +192,7 @@
 <ul>
 <li>Jakub Nesetril</li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret">Arnaud Lauret</a></li>
+<li>Dave Goldberg</li>
 </ul>
 </td>
 </tr>

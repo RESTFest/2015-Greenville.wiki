@@ -157,8 +157,6 @@
 	<div id="dditem_128" class="item html 5">
 		<a id="ddlink_128"></a>
 		<h3 class="ddheader">Saturday - Main Conference</h3>
-
-
 <table style="width: 95%;" border="0">
 <tbody>
 <tr>

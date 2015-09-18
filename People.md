@@ -32,7 +32,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [[Mayank Gupta]]
  1. [[James Higginbotham]]
  1. [[Matthew Erbs]]
- 1. [[Erik Mogensen]]
+ 1. [Erik Mogensen](mogsie)
  1. [[Michael Ottoson]]
  1. [[Bryan Austin]]
  1. [[Court Brown]]

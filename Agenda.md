@@ -282,9 +282,12 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">7:00 PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
-<p style="text-align: left;"><strong>After Party<br /></strong></p>
+<p style="text-align: left;"><strong>After Party<br /></strong><br /><br /><br /><img style="display: block; margin-left: auto; margin-right: auto;" src="/media/photos/8ea8c876-56bf-dd34-3183-b77c1d7af95f.gif" alt="Liberty Tap Room &amp; Grill" width="150" height="66" /></strong></p>
+<div><a href="https://www.google.com/maps/place/941+S+Main+St,+Greenville,+SC+29601/@34.8430278,-82.4088326,17z/data=!3m1!4b1!4m2!3m1!1s0x88583035a1c7aa39:0xb5aef1e28f62706c"><span>941 South Main St.</span><br /></a> <a href="https://www.google.com/maps/place/941+S+Main+St,+Greenville,+SC+29601/@34.8430278,-82.4088326,17z/data=!3m1!4b1!4m2!3m1!1s0x88583035a1c7aa39:0xb5aef1e28f62706c"><span>Greenville</span>, 							<span>SC</span> <span>29601</span></a></div></p>
 </td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
+<a href="http://apidays.io/"><img style="display: block; margin-left: auto; margin-right: auto;" src="/media/photos/356520c8-ed01-f2d4-fdf6-e9108c9e7483.png" alt="API Days" width="250" height="209" /></a>
+</td>
 </tr>
 </tbody>
 </table>

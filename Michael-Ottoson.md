@@ -12,4 +12,6 @@ Since last we met I've switched houses and switched jobs.  No time to work on th
 
 I'm coming with questions aplenty.
 
-And maybe this year I'll prepare my Five in Five earlier than the night before.  No promises.
+Five in Five:  Traps I fall into - can you help me?
+
+Feature talk (if there is time to slot me in): "REST - an overview"  This is a canned presentation I came up with a couple years ago.  I would love for you to criticize it to shreds to help me make it better.

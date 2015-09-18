@@ -99,7 +99,7 @@
 <li>Doug Cone - <a href="https://docs.google.com/presentation/d/126MZeaIt_NRAFTye4UDWDbFdAVOLreSN0lEcLhgBJMs/edit?usp=sharing">slides</a></li>
 <li><a href="/RESTFest/2015-Greenville/wiki/Thomas-Velthoven">Thomas Velthoven</a></li>
 <li>Misha</li>
-
+<li>Glenn</li>
 </ul>
 </div>
 <div>

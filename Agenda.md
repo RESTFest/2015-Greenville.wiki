@@ -247,6 +247,7 @@
  <div>
 <ul>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Ronnie-Mitra">Ronnie Mitra</a></li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Court-Brown">Court Brown</a></li>
 </ul>
 
 <br />

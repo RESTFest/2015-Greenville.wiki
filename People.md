@@ -5,13 +5,11 @@ _NOTE: If you're attending and your name is not here, add it!_
 
  1. [[Mike Amundsen]]
  1. [[Benjamin Young]]
- 1. ~~[[Darrel Miller]]~~ :-(
  1. [[Jonathan Robie]]
  1. [[Arnaud Lauret]]
  1. [[Glenn Block]]
  1. [[Ronnie Mitra]]
  1. [[Shelby Switzer]]
- 1. [[Brian Sletten]]
  1. [[Irakli Nadareishvili]]
  1. [[Thomas Velthoven]]
  1. [[Erik Azar]]
@@ -24,7 +22,6 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [[Eric Oestrich]]
  1. [[Emmanuel Paraskakis]]
  1. [[Jakub Nesetril]]
- 1. [[Todd Fredrich]]
  1. [[Chris Woodruff]]
  1. [[Ryan McAllan]]
  1. [[Dave Goldberg]]
@@ -39,7 +36,6 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [[Michael Ottoson]]
  1. [[Bryan Austin]]
  1. [[Court Brown]]
- 1. ~~[[Keith Casey]]~~ :frowning: 
  1. [[Joshua Johnson]]
  1. [[Eli Knebel]]
  1. [[Bonnie Mattson]]
@@ -55,3 +51,10 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [[Tom Long]]
  1. [[Brad Hart]]
  1. [[Mehdi Medjaoui]]
+
+#### Didn't make it :frowning: 
+
+ 1. [[Darrel Miller]]
+ 1. [[Todd Fredrich]]
+ 1. [[Keith Casey]]
+ 1. [[Brian Sletten]]

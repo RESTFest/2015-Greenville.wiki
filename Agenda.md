@@ -81,6 +81,7 @@
 <li>Andrus Adamchik</li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Daniel-Yokomizo">Daniel Yokomizo</a> -- </li>
 <li>Larry Staton Jr.</li>
+<li>Ken Wronkiewicz</li>
 </ul>
 </div>
 </td>

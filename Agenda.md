@@ -204,7 +204,9 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>More FiveInFive Talks</strong> (about 5)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 <div>
-<br/>
+<ul>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Emmanuel-Paraskakis">Emmanuel Paraskakis</a></li>
+</ul>
 <br/>
 <br/>
 <br />

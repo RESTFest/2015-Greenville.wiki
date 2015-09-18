@@ -5,4 +5,5 @@
 * [Uber] (https://github.com/mamund/media-types/blob/master/uber-hypermedia.asciidoc)
 * [JSON-LD] (http://www.w3.org/TR/json-ld/)
 * [Mason] (https://github.com/JornWildt/Mason)
+* [JSON-API] (http://jsonapi.org/)
 

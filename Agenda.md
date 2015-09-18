@@ -252,9 +252,6 @@
 <br/>
 <br/>
 <br/>
-<ul>
-<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Court-Brown">Court Brown</a></li>
-</ul>
  </div>
 </td>
 </tr>

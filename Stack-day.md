@@ -23,6 +23,7 @@ add your name a a title here.*
  * **[Mike Amundsen](https://github.com/RESTFest/2015-Greenville/wiki/Mike-Amundsen)** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)
  * **[Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/Dilip-Krishnan)** - (if time) Demo of [springfox](http://springfox.io). How to easily provide documentation for your spring-mvc services.
  * **[Mehdi Medjaoui](https://github.com/RESTFest/2015-Greenville/wiki/Mehdi-Medjaoui)** - ...
+ * **[Ben Longden](https://github.com/RESTFest/2015-Greenville/wiki/Ben-Longden)** - (if time) Demo of HTTP Labs
 
 ### What is StackDay?
 StackDay talks are usually 30mins in length. This is a time to do a demo, talk about why you like the library/framework/tool, etc. and generally show it off to the group. 

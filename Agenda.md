@@ -80,7 +80,7 @@
 <li>Court Brown</li>
 <li>Andrus Adamchik</li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Daniel-Yokomizo">Daniel Yokomizo</a> -- </li>
-<li>Person</li>
+<li>Larry Staton Jr.</li>
 </ul>
 </div>
 </td>

@@ -109,7 +109,7 @@
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">5:00-6:30</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><em>Dinner Break - wander Main St.</em></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><em>Dinner Break - Sushi at The Innovate Building</em></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">&#160;</td>
 </tr>
 <tr>

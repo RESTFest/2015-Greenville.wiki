@@ -12,10 +12,11 @@ add your name a a title here.*
  * **[Shelby Switzer](https://github.com/RESTFest/2015-Greenville/wiki/Shelby-Switzer)** – [API-in-a-Box](https://github.com/switzersc/api-in-a-box): Civic hacking with hypermedia API containers
  * **[Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret)** - A demo of Swagger definition customization with [Vendor Extensions] (http://swagger.io/specification/#vendorExtensions) and render with Swagger editor and Swagger UI
  * **[Bonnie Mattson](https://github.com/RESTFest/2015-Greenville/wiki/Bonnie-Mattson)** - Monolith to Microservices- the evolution of [Context.io](https://context.io/) 
+ * **[Eric Oestrich](https://github.com/RESTFest/2015-Greenville/wiki/Eric-Oestrich)** - [Kubernetes](http://kubernetes.io/) and [Docker](https://www.docker.com/), how they help with deploying your fancy hypermedia application
 
 ####On Deck:
-
- * **[Eric Oestrich](https://github.com/RESTFest/2015-Greenville/wiki/Eric-Oestrich)** - [Kubernetes](http://kubernetes.io/) and [Docker](https://www.docker.com/), how they help with deploying your fancy hypermedia application
+ * **[Jonathan Robie](https://github.com/RESTFest/2015-Greenville/wiki/Jonathan-Robie)** - RAML Talk 
+ * **[Ben Longden](https://github.com/RESTFest/2015-Greenville/wiki/Ben-Longden)** - Demo of HTTP Labs
 
 ####Not Presented:
  
@@ -23,7 +24,6 @@ add your name a a title here.*
  * **[Mike Amundsen](https://github.com/RESTFest/2015-Greenville/wiki/Mike-Amundsen)** - Making Hypermedia Cheap with the Representor Pattern (_A demo and a challenge_)
  * **[Dilip Krishnan](https://github.com/RESTFest/2015-Greenville/wiki/Dilip-Krishnan)** - (if time) Demo of [springfox](http://springfox.io). How to easily provide documentation for your spring-mvc services.
  * **[Mehdi Medjaoui](https://github.com/RESTFest/2015-Greenville/wiki/Mehdi-Medjaoui)** - ...
- * **[Ben Longden](https://github.com/RESTFest/2015-Greenville/wiki/Ben-Longden)** - (if time) Demo of HTTP Labs
 
 ### What is StackDay?
 StackDay talks are usually 30mins in length. This is a time to do a demo, talk about why you like the library/framework/tool, etc. and generally show it off to the group. 

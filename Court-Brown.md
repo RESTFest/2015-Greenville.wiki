@@ -37,6 +37,6 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top">https://docs.google.com/presentation/d/1Qlw2Skuy-u-NyikBig8U7aqlwOpX2rxDkJaOjfRHqxo/edit?usp=sharing</td>
   </tr>
 </table>

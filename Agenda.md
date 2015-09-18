@@ -244,9 +244,6 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
 <br/>
  <div>
-<ul>
-<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Court-Brown">Court Brown</a></li>
-</ul>
 
 <br />
 </b>
@@ -255,6 +252,9 @@
 <br/>
 <br/>
 <br/>
+<ul>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Court-Brown">Court Brown</a></li>
+</ul>
  </div>
 </td>
 </tr>

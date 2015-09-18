@@ -14,7 +14,7 @@ I'm coming with questions aplenty.
 
 Five in Five:
 Traps I fall into - can you help me?
-- OR -
+OR
 PointW.WebApi.ResourceModel
 
 Feature talk (if there is time to slot me in): "REST - an overview"  This is a canned presentation I came up with a couple years ago.  I would love for you to criticize it to shreds to help me make it better.

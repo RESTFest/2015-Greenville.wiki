@@ -29,6 +29,7 @@
      * [Hack Day Thursday Proposals](wiki/Hack Day)
    * Friday
      * [Stack Day Friday](wiki/Stack-Day)
+     * [[Friday Afternoon Talks]]
      * [Keynote Friday](wiki/Keynote)
      * [Game Night](wiki/Game-Night)
    * Saturday

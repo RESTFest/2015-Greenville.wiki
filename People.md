@@ -51,6 +51,7 @@ _NOTE: If you're attending and your name is not here, add it!_
  1. [[Tom Long]]
  1. [[Brad Hart]]
  1. [[Mehdi Medjaoui]]
+ 1. [[Chuck Gabriel]]
 
 #### Didn't make it :frowning: 
 

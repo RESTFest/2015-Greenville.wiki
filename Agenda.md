@@ -94,9 +94,9 @@
 <div><ul>
 <li>Matthew Erbs</li>
 <li>Anya Stettler</li>
-<li><a href="https://docs.google.com/presentation/d/1ASjY2snjKaUZlJZlASo_Ehtj-pFCrfjlzD-GVIx2HuQ/edit?usp=sharing">Luke Stokes</a></li>
+<li>Luke Stokes</li>
 <li>Doug Cone</li>
-<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Thomas-Velthoven">Thomasd Velthoven</a></li>
+<li><a href="/RESTFest/2015-Greenville/wiki/Thomas-Velthoven">Thomas Velthoven</a></li>
 
 </ul>
 </div>

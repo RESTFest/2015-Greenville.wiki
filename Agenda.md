@@ -95,6 +95,7 @@
 <li>Matthew Erbs</li>
 <li>Anya Stettler</li>
 <li>Luke Stokes</li>
+<li>Doug Cone</li>
 </ul>
 </div>
 <div>

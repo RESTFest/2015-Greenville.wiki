@@ -192,8 +192,8 @@
 <ul>
 <li>Jakub Nesetril</li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret">Arnaud Lauret</a></li>
-<li>Erik Azar</li>
-<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Steven-Willmott">Steven Willmott</a></li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Erik-Azar">Erik Azar</a></li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Steve-Willmott">Steven Willmott</a></li>
 
 </ul>
 </td>

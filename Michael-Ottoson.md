@@ -6,7 +6,7 @@
 </table>
 
 
-This is my second REST Fest.
+This is my second time at REST Fest.
 
 Since last we met I've switched houses and switched jobs.  No time to work on the things I was working on last year.  As lucky timing would have it, we are starting a new project at work that would benefit from Hypermedia API - just in time for REST Fest 2015.  
 

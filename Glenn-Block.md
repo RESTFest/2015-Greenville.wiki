@@ -25,20 +25,19 @@
   <tr>
     <th valign="top">Title</th>
     <td valign="top" align="left">
-Building an API for handling massive amounts of data
+Building a REPL for Big Data in node
     </td>
   </tr>
   <tr>
     <th valign="top">Level</th>
     <td valign="top">
-<a href="Extended-Talk">Extended Talk</a>
+<a href="Five-In-Five">Five in Five</a>
     </td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-How can you build an API for managing big data? I’ll discuss the practical aspects of building an API for big data, from what is sent across the wire, to how to build a backend that is secure and can scale. I’ll do this in the context of my firsthand experience building our Splunk API which is used to manage some of the largest realtime data workloads. 
-    </td>
+I love working with REPLs, and they are not just for code. In this Five in Five, I'll show you a new node CLI I recently whipped up for issuing queries against Big Data. I'll also show you how easy it is to build your own domain specific REPLs with node</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>

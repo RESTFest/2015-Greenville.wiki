@@ -11,10 +11,10 @@ add your name a a title here.*
  * **[Glenn Block](https://github.com/RESTFest/2015-Greenville/wiki/Glenn-Block)** - A high throughput API for receiving application events in [Splunk] (https://dev.splunk.com) 
  * **[Shelby Switzer](https://github.com/RESTFest/2015-Greenville/wiki/Shelby-Switzer)** – [API-in-a-Box](https://github.com/switzersc/api-in-a-box): Civic hacking with hypermedia API containers
  * **[Arnaud Lauret](https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret)** - A demo of Swagger definition customization with [Vendor Extensions] (http://swagger.io/specification/#vendorExtensions) and render with Swagger editor and Swagger UI
+ * **[Bonnie Mattson](https://github.com/RESTFest/2015-Greenville/wiki/Bonnie-Mattson)** - Monolith to Microservices- the evolution of [Context.io](https://context.io/) 
 
 ####On Deck:
 
- * **[Bonnie Mattson](https://github.com/RESTFest/2015-Greenville/wiki/Bonnie-Mattson)** - Monolith to Microservices- the evolution of [Context.io](https://context.io/) 
  * **[Eric Oestrich](https://github.com/RESTFest/2015-Greenville/wiki/Eric-Oestrich)** - [Kubernetes](http://kubernetes.io/) and [Docker](https://www.docker.com/), how they help with deploying your fancy hypermedia application
 
 ####Not Presented:

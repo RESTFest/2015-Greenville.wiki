@@ -231,7 +231,8 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:00-1:45</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Extended Talks</strong><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Select Attendees<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Select Attendees<br /><li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Michael-Ottoson">Michael Ottoson</a> (?)</li>
+</td>
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:45-2:00<br /></td>

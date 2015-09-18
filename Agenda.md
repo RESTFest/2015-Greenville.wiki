@@ -242,6 +242,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-3:30</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Afternoon FiveInFive Talks</strong> (about 6)<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
 <br/>
  <div>
 

@@ -37,7 +37,7 @@ Building a REPL for Big Data in node
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-I love working with REPLs, and they are not just for code. In this Five in Five, I'll show you a new node CLI I recently whipped up for issuing queries against Big Data. I'll also show you how easy it is to build your own domain specific REPLs with node</td>
+I love working with REPLs, and they are not just for code. In this Five in Five, I'll show you a new node CLI I recently whipped up for issuing queries against an API, in this case for Big Data. I'll also show you how easy it is to build your own domain specific REPLs with node that can consume your favorite APIs</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>

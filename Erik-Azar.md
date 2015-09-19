@@ -44,6 +44,6 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">Availiable after my talk</td>
+    <td valign="top"><a href="http://azare.github.io/RestFest2015-5in5/#/">Slides on GitHub</a></td>
   </tr>
 </table>

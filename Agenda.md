@@ -171,7 +171,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><b>Extended Talks </b><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
 <p>Leonard Richardson</p>
-<p>&#160;</p>
+<p>Ken Wronkiewicz</p>
 </td>
 </tr>
 <tr>

@@ -95,3 +95,11 @@ It's mostly Node.js-oriented now. Trying to make it front-end Javascript
 1. Github Page: <http://jsclient.uberhypermedia.org/>
 
 submitted by [Irakli Nadareishvili](http://github.com/inadarei)
+
+##### [[Hypermedia Client Dashboard]]
+
+Written in JavaScript using gridster and express.
+
+1. BitBucket Page: <https://bitbucket.org/restfestviz/restfest-dashboard>
+
+submitted by [Viz Pittsburgh](http://www.gdviz.com/)

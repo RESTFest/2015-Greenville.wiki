@@ -96,7 +96,7 @@ It's mostly Node.js-oriented now. Trying to make it front-end Javascript
 
 submitted by [Irakli Nadareishvili](http://github.com/inadarei)
 
-##### [[Hypermedia Client Dashboard]]
+##### [[Hypermedia Dashboard Client]]
 
 Written in JavaScript using gridster and express.
 

@@ -40,7 +40,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Fun with Raspberry Pis</th>
+    <th valign="top" align="left">Worfcam</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -48,7 +48,7 @@
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">Showing off my side project with raspberry pis</td>
+    <td valign="top">Showing off my side project, [Worfcam](https://worfcam.com)</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>

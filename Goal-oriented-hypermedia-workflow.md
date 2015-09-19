@@ -16,7 +16,7 @@ Sample use cases
 * Can build on existing standards
 * Client is in control
 
-## How does it work? (needs to be prettier)
+## How does it work? (needs to be prettier / and need to describe actors)
 
 * Client sends a context to a Context Controller to express the goal it wants to perform. The context contains the goal description and related data.
 * Context Controller creates a context resource.

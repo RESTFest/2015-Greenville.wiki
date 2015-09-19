@@ -4,7 +4,7 @@
      <img src="" />
     </td>
     <td valign="top">
-      <p>Bonnie Mattson is a Software Engineer at <a href="http://context.io/" title="context.io ">Context.io</a> A RESTFul API that sits ontop of IMAP
+      <p>Bonnie Mattson is a Software Engineer at <a href="http://context.io/" title="context.io ">Context.io</a> A RESTFul API that sits on top of IMAP
 </p>
     </td>
     <td valign="top">
@@ -27,7 +27,7 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="Five-In-Five">Stack Day/a></td>
+    <td valign="top"><a href="Five-In-Five">Stack Day</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>

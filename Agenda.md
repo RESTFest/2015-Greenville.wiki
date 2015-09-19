@@ -207,7 +207,7 @@
 <ul>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Emmanuel-Paraskakis">Emmanuel Paraskakis</a></li>
 <li>Ed Moore</li>
-<li>Jakub Nesetril</li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Jakub-Nesetril">Jakub Nesetril</a></li>
 <li>Chris Reising</li>
 <li>Josh Johnson</li>
 <li>James Snell</li>

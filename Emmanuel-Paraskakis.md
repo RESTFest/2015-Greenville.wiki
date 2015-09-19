@@ -7,5 +7,6 @@ I also organize [API Craft San Francisco](http://www.meetup.com/api-craft-san-fr
 
 ### 5 in 5 Talk:
 Markdown Syntax for Object Notation
+
 Schemas are powerful, but if you have ever tried to write one you probably felt it is more pain than it needs to be. And not just for writing. Reading a schema is no fun either.
 MSON is a Markdown syntax for describing data structures, independently of how they might be serialized.

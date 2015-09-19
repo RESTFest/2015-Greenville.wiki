@@ -1,4 +1,4 @@
-*Note: This is a snapshot from RESTFEST. Future updates have moved to the Hypergoal repo [here] (https://github.com/hypergoal/hypergoal_docs/blob/master/README.md)*
+**Hypergoal** - goal oriented hypermedia workflow
 
 A system for which enables hypermedia clients to express a goal which the server directs them to achieve. This differs from traditional clients in which the server(s) generally do not have the context of what the client is trying to do.
 
@@ -16,15 +16,13 @@ Sample use cases
 * Misha put your info here :-)
 
 ## Why Care? Why do we need this? What is different?
-
-* Not top-down workflow
-* Clients focus on the goal rather than the rel
-* Additional workflows can be discovered as part of an existing workflow
+* We need to enable hypermedia clients to participate in complex and distributed business processes across multiple systems and vendors
+* Allows clients to focus on the goal rather than the rel
+* Additional workflows can be discovered as part of an existing workflow.
+* The workflow can change and evolve dynamically.
 * Allows work to be highly distributed across many systems
-* Can model complex business processes across multiple vendors
 * Does not require third party systems to be coordinated
 * Can build on existing standards
-* Client is in control
 
 ## How does it work? 
 
@@ -101,11 +99,11 @@ planning:
     booking1(option1)
     booking2(option2)
 
-reconsiliation
+reconciliation
   executed-transition(booking)
 
 
 advice provider
 ranker
 planner
-reconsiler
+reconciler

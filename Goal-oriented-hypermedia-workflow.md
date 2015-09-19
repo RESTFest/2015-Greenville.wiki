@@ -19,11 +19,12 @@ Sample use cases
 ## How does it work? 
 
 ### Concepts
-* `Context`
-* `Activity`
-* `Workflow`
-* `Step`
-
+* `Context` - A JSON object which contains the goal that the client is trying to achieve, and data related to the achievement of that goal. It is a JSON-LD document.
+* `Activity` - A JSON object which contains one or more `Steps` which may be executed in parallel.
+* `Step` - A JSON object which contains two links:
+  * A link to a resource which can be a task or another workflow. 
+  * A link to a completion callback for the `Step`.
+* `Worklow` - A JSON object which contains one or more Activities which are necessary to complete a goal.
 ### Actors
 * `Client` - The client who is trying to achieve a goal
 * `Context Controller` - Manages persistence of the `Context`

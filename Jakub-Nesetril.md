@@ -1,4 +1,4 @@
-![Jakub](https://pbs.twimg.com/profile_images/378800000476969697/532f64096f06b3ce60db19377f157885_400x400.jpeg)
+![Jakub](https://pbs.twimg.com/profile_images/378800000476969697/532f64096f06b3ce60db19377f157885_bigger.jpeg)
 
 ### Founder at [Apiary](https://apiary.io)
 [@jakubnesetril](https://twitter.com/jakubnesetril)

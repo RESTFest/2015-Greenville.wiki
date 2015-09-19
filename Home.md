@@ -21,7 +21,7 @@
 </tr>
 </table>
 
-#### [[BetterRESTFest]] - Ideas on ways to make RESTFest even better.
+*[[BetterRESTFest]] - Ideas on ways to make RESTFest even better.*
 
  * [**RESTFest.org**](http://www.restfest.org/)
  * [Code of Conduct](http://www.restfest.org/code_of_conduct)

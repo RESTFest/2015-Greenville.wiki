@@ -92,7 +92,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><strong>Five-in-Five Talks - Part II</strong> (about 7)<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br />
 <div><ul>
-<li>Matthew Erbs</li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Matthew-Erbs">Matthew Erbs<a/></li>
 <li>Anya Stettler</li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Luke-Stokes">Luke Stokes</a></li>
 <li>Doug Cone - <a href="https://docs.google.com/presentation/d/126MZeaIt_NRAFTye4UDWDbFdAVOLreSN0lEcLhgBJMs/edit?usp=sharing">slides</a></li>

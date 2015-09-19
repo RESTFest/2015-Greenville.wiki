@@ -1,3 +1,5 @@
+*Note: This is a snapshot from RESTFEST. Future updates have moved to the Hypergoal repo [here] (https://github.com/hypergoal/hypergoal_docs/blob/master/README.md)*
+
 A system for which enables hypermedia clients to express a goal which the server directs them to achieve. This differs from traditional clients in which the server(s) generally do not have the context of what the client is trying to do.
 
 Sample use cases

@@ -56,7 +56,7 @@ It's hard to beat Ryan MacAwesome's proposal, but I'll try.  A couple of years a
 
 My proposal is to allow just that by allowing for "decision making" hypermedia clients that can tell the server what course of action to do next, based on the history of the thing in question, provided to the decision making client, along with hypermedia controls on what it decides to do.
 
-For a full example, we could try to build a "hypermedia chess game" (it's done before) but where the clients know they're playing chess, but the server doesn't.  We might get a repeat of the hypermedia client that didn't know it was playing chess to see some really poor chess games, but also interactive chess games where (in a browser) you hop between chess games at random, playing the "next" move, for black or white. By [Erik Mogensen](Mogsie)
+For a full example, we could try to build a "hypermedia chess game" (it's done before) but where the clients know they're playing chess, but the server doesn't.  We might get a repeat of the hypermedia client that didn't know it was playing chess to see some really poor chess games, but also interactive chess games where (in a browser) you hop between chess games at random, playing the "next" move, for black or white. By [Erik Mogensen](Mogsie) ([Slides from "demo"](https://docs.google.com/presentation/d/1wEfIVElZXlKcNR6jw7HRksTdz6tQp8EDk1B-nUX3mqI/edit#slide=id.gc92d91843_0_266))
 
  - :speech_balloon: I've *never* been disappointed by anything Mr. Mogensen has suggested/presented! I like chess, so I'm down with this one too! [Ryan MacAwesome](http://github.com/rhynodesigns)
 

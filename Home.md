@@ -21,6 +21,7 @@
 </tr>
 </table>
 
+#### [**BetterRESTFest**]
  * [**RESTFest.org**](http://www.restfest.org/)
  * [Code of Conduct](http://www.restfest.org/code_of_conduct)
  * [People](wiki/People)

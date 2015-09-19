@@ -14,6 +14,8 @@
       <p>
 LinkRest demo. <a href=""https://github.com/rzen/link-rest-cms-demo">ExtJS-based</a>. <a href="https://github.com/andrus/link-rest-cms-demo">Pure</a>. <a href="http://www.nhl.com/stats/player">Player stats</a> on nhl.com with SAP HANA.
       </p>
+
+<p>@rzenetl</p>
     </td>
   </tr>
   <tr>

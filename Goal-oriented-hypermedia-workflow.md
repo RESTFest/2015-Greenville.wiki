@@ -1,4 +1,4 @@
-A system for which enables hypermedia clients to express a goal which the server helps them to achieve. This differs from traditional clients in which the server(s) generally do not have the context of what the client is trying to do.
+A system for which enables hypermedia clients to express a goal which the server directs them to achieve. This differs from traditional clients in which the server(s) generally do not have the context of what the client is trying to do.
 
 Sample use cases
 
@@ -16,18 +16,20 @@ Sample use cases
 * Can build on existing standards
 * Client is in control
 
-## How does it work? (needs to be prettier / and need to describe actors)
+## How does it work? 
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%204.png)
 
-* Client sends a context to a Context Controller to express the goal it wants to perform. The context contains the goal description and related data.
-* Context Controller creates a context resource.
-* Context is sent to the Workflow Controller which determines if pre-requisite information is there.
-* If so, it returns an Activity containing a list of possible steps to the client, some of which are required and all off which may be performed in parallel.
-* If not, it returns an Activity which contains steps for completing the information
-* Each step has a reference to a task or workflow. It also contains a callback to the Context Controller to say that the step has completed.
-* There is a also a done callback to the Workflow Controller for when the Activity is completed
+1 - Client sends a context to a Context Controller to express the goal it wants to perform. The context contains the goal description and related data.
+2 - Context Controller persists a Context resource. (add link here)
+3 - Context is sent to the Workflow Controller.
+4 - Workflow Controller validates that the Context contains the pre-requisite information.
+5 - Workflow Controller returns an activity to the client
+  * If the Context is valid, the controller returns an Activity containing a list of possible steps to the client, some of which are required and all off which may be performed in parallel. 
+  * If the Context is not valid, the controller returns an Activity which contains steps for making the Context valid. 
+  * Each step with the Activity has a reference to a task or workflow. It also contains a callback to the Context Controller to say that the step has completed.
+  * There is a also a done callback to the Workflow Controller for when the Activity is completed
 Each step completion callback request must contain a new nested Context with data from the completion of the step.
-* The Context Controller persists the nested Context. 
+6 - The Context Controller persists the nested Context. 
 * It then creates a new version of the current goal Context, which it updates with a link to the nested Context.
 * Once the done callback is invoked, the Workflow Controller checks to see if the Activity has truly been completed (by looking at the goal Context) 
 * If the Activity has not been completed, it will return a new Activity with the remaining steps that need to be completed. 

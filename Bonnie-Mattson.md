@@ -51,7 +51,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Bringing Science to the Masses via REST</th>
+    <th valign="top" align="left">Bringing Science is Hard: Lowering the Barrier of Entry with REST</th>
   </tr>
   <tr>
     <th valign="top">Level</th>

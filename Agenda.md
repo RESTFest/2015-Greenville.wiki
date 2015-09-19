@@ -287,6 +287,7 @@
     <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Rouslan-Zenetl">Rouslan Zenetl</a></li>
     <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Leonard-Richardson">Leonard Richardson</a></li>
     <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Benjamin-Young">Benjamin Young</a></li>
+  <li>Brad Hart</li>
   </ul>
 </div>
 </td>

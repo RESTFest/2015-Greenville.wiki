@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="http://amundsen.com/images/mca-photos/mca-icon-d.jpg" />
+     <img src="" />
     </td>
     <td valign="top">
       <p>Bonnie Mattson is a Software Engineer at <a href="http://context.io/" title="context.io ">Context.io</a> A RESTFul API that sits ontop of IMAP
@@ -10,7 +10,7 @@
     <td valign="top">
       <ul>
         <li><a href="http://twitter.com/bonmatts">@bonmatts</a></li>
-        <li><a href="http://github.com/bonmatts">github.com/mamund</a></li>
+        <li><a href="http://github.com/bonmatts">github.com/bonmatts</a></li>
         <li><a href="mailto:blmattson-AT-gmail-DOT-COM">blmattson-AT-gmail-DOT-com</a></li>
       </ul>    
     </td>

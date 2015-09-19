@@ -23,7 +23,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Applying Systems Design To Improve API Design</th>
+    <th valign="top" align="left">API Thinking: Applying Systems Design To Improve API Design</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -43,7 +43,7 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">Here's hoping...
+    <td valign="top">[Slideshare](http://www.slideshare.net/launchany/api-thinking-how-to-design-apis-through-systems-design)
    </td>
   </tr>
 </table>

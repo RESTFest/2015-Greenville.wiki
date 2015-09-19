@@ -6,6 +6,8 @@ Don't feel qualified? You are.
 
 Don't have enough time? Write something short or team up with someone if you want. 
 
+Don't know what to write? Summarize someone's presentation using their slide deck.
+
 For now, let's use this Wiki page as a hub page to link to other Wiki pages, slide decks, and captured conversations below that we want to include into the book. You can use Markdown, as LeanPub supports it natively and can produce PDF, EPUB, and MOBI as output for consumption on a variety of devices. 
 
 ***

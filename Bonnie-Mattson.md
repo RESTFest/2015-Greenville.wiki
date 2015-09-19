@@ -61,7 +61,7 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-        There exist many computational tools for the analysis of scientific data. However, many of them rely on confusing data formats, confusing interfaces, and 
+        There exist many computational tools for the analysis of scientific data. However, many of them rely on non-standard data formats, confusing interfaces, and the biggest DSLs ever. I propose simplifying the workflow for the analysis of genetic code via a RESTful interface, thus allowing non-academics to experiment with cutting edge-science.
       </p>
     </td>
   </tr>

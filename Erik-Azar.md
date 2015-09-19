@@ -45,6 +45,6 @@
   <tr>
     <th valign="top">Slides</th>
     <td valign="top">
-   </td>
+   <td>Availiable after my talk</td>
   </tr>
 </table>

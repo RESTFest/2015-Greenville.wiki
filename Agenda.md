@@ -277,7 +277,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 <div>
   <ul>
-    <li>Tom Long</li>
+    <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Tom-Long">Tom Long</a></li>
   </ul>
 </div>
 </td>

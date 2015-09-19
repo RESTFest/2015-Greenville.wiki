@@ -43,7 +43,7 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">[Slideshare](http://www.slideshare.net/launchany/api-thinking-how-to-design-apis-through-systems-design)
+    <td valign="top"><a href="http://www.slideshare.net/launchany/api-thinking-how-to-design-apis-through-systems-design">Slideshare</a>
    </td>
   </tr>
 </table>

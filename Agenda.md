@@ -276,7 +276,9 @@
 </td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" valign="middle">
 <div>
-<blink>blinky</blink>
+  <ul>
+    <li>Tom Long</li>
+  </ul>
 </div>
 </td>
 </tr>

@@ -24,7 +24,7 @@ Sample use cases
 * `Workflow`
 * `Step`
 
-### Actos
+### Actors
 * `Client` - The client who is trying to achieve a goal
 * `Context Controller` - Manages persistence of the `Context`
 * `Workflow Controller` - Manages the overall workflow to help the client achieve it's goal. Ensures the `Context` is always valid. Creates `Activities` for the client to navigate the workflow.

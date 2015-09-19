@@ -46,7 +46,7 @@ You have a nice shiny RESTful API providing data for your consumption. Now what 
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Bayes' Theorem | Explained like you are 5 [or 10].</th>
+    <th valign="top" align="left">Try Something New! Kitematic [Docker] | Postgres</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -56,7 +56,7 @@ You have a nice shiny RESTful API providing data for your consumption. Now what 
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-You have a nice shiny RESTful API providing data for your consumption. Now what do you DO with that data? How do you know its accruate? Bayes' Theorem is very helpful in discerning truth with less than perfect information. More specifically, Bayes' Theorem helps you determine the probability of an event when a piece of new information is introduced.    
+You go to a conference and hear about a cool new technology, or a cool feature of an old technology. Then you try to install this technology... after hours of updating dependancies, googling how to articles, and pulling your hair out, you give up. Kitematic and Docker help with that.        
       </p>
     </td>
   </tr>

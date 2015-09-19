@@ -21,11 +21,11 @@ Sample use cases
 ### Part I - Stating the initial goal
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%204.png)
 
-1 - Client sends a `Context` to a `Context Controller` to express the goal it wants to perform. This `Goal Context` contains the goal description and related data.
-2 - `Context Controller` persists the `Context resource`. (add link here)
-3 - `Context` is sent to the `Workflow Controller`.
-4 - `Workflow Controller` validates that the `Context` contains the pre-requisite information.
-5 - `Workflow Controller` returns an activity to the client
+1. Client sends a `Context` to a `Context Controller` to express the goal it wants to perform. This `Goal Context` contains the goal description and related data.
+2. `Context Controller` persists the `Context resource`. (add link here)
+3. `Context` is sent to the `Workflow Controller`.
+4. `Workflow Controller` validates that the `Context` contains the pre-requisite information.
+5. `Workflow Controller` returns an activity to the client
   * If the `Context` is valid, the controller returns an `Activity` containing a list of possible steps to the client, some of which are required and all off which may be performed in parallel. 
   * If the `Context` is not valid, the controller returns an `Activity` which contains `Steps` for making the `Context` valid. 
   * Each `Step` within the `Activity` has a link to a `Task` or A `Workflow`. The `Step` also contains a callback link to the `Context Controller` to say that the `Step` has completed.

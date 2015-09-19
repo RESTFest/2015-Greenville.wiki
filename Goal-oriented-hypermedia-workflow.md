@@ -5,6 +5,14 @@ Sample use cases
 * Attending an event
 * Purchasing a house
 
+## Team
+* [Anya Stettler] (https://github.com/anyarms)
+* [Daniel Yokomizo] (https://github.com/dyokomizo)
+* [Glenn Block] (https://github.com/glennblock)
+* [James Snell] (https://github.com/jasnell)
+* [Thomas Hovel] (https://github.com/thovell)
+* Misha put your info here :-)
+
 ## Why Care? Why do we need this? What is different?
 
 * Not top-down workflow

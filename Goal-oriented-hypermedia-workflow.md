@@ -18,6 +18,18 @@ Sample use cases
 
 ## How does it work? 
 
+### Concepts
+* `Context`
+* `Activity`
+* `Workflow`
+* `Step`
+
+### Actos
+* `Client` - The client who is trying to achieve a goal
+* `Context Controller` - Manages persistence of the `Context`
+* `Workflow Controller` - Manages the overall workflow to help the client achieve it's goal. Ensures the `Context` is always valid. Creates `Activities` for the client to navigate the workflow.
+
+
 ### Part I - Stating the initial goal
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%204.png)
 

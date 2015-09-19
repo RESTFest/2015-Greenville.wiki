@@ -39,6 +39,8 @@ by [James Higginbotham](https://github.com/jhigginbotham)
 
  - :speech_balloon: [James Higginbotham](https://github.com/jhigginbotham) - I just realized what the name of the book should be: "REST Best 2015"
 
+ - :speech_balloon: [James Higginbotham](https://github.com/jhigginbotham) - A [Wiki page](https://github.com/RESTFest/2015-Greenville/wiki/REST-Best-2015-Collaborative-eBook) has been started to collect contributions
+
 ##### Open Source Project - Hypermedia Level-up
 Pick an open source project(s) that is super useful, up and coming, or just plain likable.
 Fork it and make it Hypermedia awesome.

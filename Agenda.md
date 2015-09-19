@@ -206,7 +206,6 @@
 <div>
 <ul>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Emmanuel-Paraskakis">Emmanuel Paraskakis</a></li>
-<li>Ed Moore</li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Jakub-Nesetril">Jakub Nesetril</a></li>
 <li>Chris Reising</li>
 <li>Josh Johnson</li>
@@ -256,6 +255,7 @@
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Eli-Knebel">Eli Knebel</a></li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/David-Gardner">David Gardner</a></li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Mayank-Gupta">Mayank Gupta</a></li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Edward-Moore">Edward Moore</a></li>
 </ul>
 </ul>
 

@@ -5,7 +5,13 @@ Sample use cases
 * Attending an event
 * Purchasing a house
 
-# candidate domain model
+# Whiteboard
+
+![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%201.jpg)
+![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%202.jpg)
+![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%203.jpg)
+
+## candidate domain model
 
 planning -> bookings
 reconsiliation -> transitions

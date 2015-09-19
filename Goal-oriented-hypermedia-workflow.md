@@ -11,7 +11,7 @@ Sample use cases
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%202.jpg)
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%203.jpg)
 
-## candidate domain model
+## Candidate domain model
 
 planning -> bookings
 reconsiliation -> transitions

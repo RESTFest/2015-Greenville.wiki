@@ -34,13 +34,13 @@ Sample use cases
 ### Part II - Completing the activity and moving on
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%205.png)
 
-6 - The client follows a `Step` within the `Activity`.
-7 - The client follows the `Step` completion callback passing in a new `Step Context` which contains the data for the `Step`.
-8 - The `Context Controller` persists the `Step Context`. It then makes a copy of the `Goal Context` which contains a link to the `Step Context`. 
-9 - If there are more steps to be performed, goto step `6`.
-10 - The client invokes the `Activity` completed callback.
-11 - The `Workflow Controller` validates that all required `Activity Steps` were completed.
-12
+6. The client follows a `Step` within the `Activity`.
+7. The client follows the `Step` completion callback passing in a new `Step Context` which contains the data for the `Step`.
+8. The `Context Controller` persists the `Step Context`. It then makes a copy of the `Goal Context` which contains a link to the `Step Context`. 
+9. If there are more steps to be performed, goto step `6`.
+10. The client invokes the `Activity` completed callback.
+11. The `Workflow Controller` validates that all required `Activity Steps` were completed.
+12.
   * If the `Activity` has not been completed, it will return a new `Activity` with the remaining `Steps` that need to be completed. 
   * If the `Activity` has been completed, then it will return a new `Activity` containing the next of set of `Steps` in the `Workflow`.
 13 - Goto step `6`

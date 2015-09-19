@@ -21,24 +21,29 @@ Sample use cases
 ### Part I - Stating the initial goal
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%204.png)
 
-1 - Client sends a context to a Context Controller to express the goal it wants to perform. The context contains the goal description and related data.
-2 - Context Controller persists a Context resource. (add link here)
-3 - Context is sent to the Workflow Controller.
-4 - Workflow Controller validates that the Context contains the pre-requisite information.
-5 - Workflow Controller returns an activity to the client
-  * If the Context is valid, the controller returns an Activity containing a list of possible steps to the client, some of which are required and all off which may be performed in parallel. 
-  * If the Context is not valid, the controller returns an Activity which contains steps for making the Context valid. 
-  * Each step with the Activity has a reference to a task or workflow. It also contains a callback to the Context Controller to say that the step has completed.
-  * There is a also a done callback to the Workflow Controller for when the Activity is completed
-Each step completion callback request must contain a new nested Context with data from the completion of the step.
-6 - The Context Controller persists the nested Context. 
-* It then creates a new version of the current goal Context, which it updates with a link to the nested Context.
-* Once the done callback is invoked, the Workflow Controller checks to see if the Activity has truly been completed (by looking at the goal Context) 
-* If the Activity has not been completed, it will return a new Activity with the remaining steps that need to be completed. 
-* If the activity has been completed, then it will return a new Activity containing the next of set of steps in the Workflow.
+1 - Client sends a `Context` to a `Context Controller` to express the goal it wants to perform. This `Goal Context` contains the goal description and related data.
+2 - `Context Controller` persists the `Context resource`. (add link here)
+3 - `Context` is sent to the `Workflow Controller`.
+4 - `Workflow Controller` validates that the `Context` contains the pre-requisite information.
+5 - `Workflow Controller` returns an activity to the client
+  * If the `Context` is valid, the controller returns an `Activity` containing a list of possible steps to the client, some of which are required and all off which may be performed in parallel. 
+  * If the `Context` is not valid, the controller returns an `Activity` which contains `Steps` for making the `Context` valid. 
+  * Each `Step` within the `Activity` has a link to a `Task` or A `Workflow`. The `Step` also contains a callback link to the `Context Controller` to say that the `Step` has completed.
+  * There is a also an `Activity` completed callback link which points to the `Workflow Controller`.
 
 ### Part II - Completing the activity and moving on
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%205.png)
+
+6 - The client follows a `Step` within the `Activity`.
+7 - The client follows the `Step` completion callback passing in a new `Step Context` which contains the data for the `Step`.
+8 - The `Context Controller` persists the `Step Context`. It then makes a copy of the `Goal Context` which contains a link to the `Step Context`. 
+9 - If there are more steps to be performed, goto step `6`.
+10 - The client invokes the `Activity` completed callback.
+11 - The `Workflow Controller` validates that all required `Activity Steps` were completed.
+12
+  * If the `Activity` has not been completed, it will return a new `Activity` with the remaining `Steps` that need to be completed. 
+  * If the `Activity` has been completed, then it will return a new `Activity` containing the next of set of `Steps` in the `Workflow`.
+13 - Goto step `6`
 
 ## Whiteboard
 

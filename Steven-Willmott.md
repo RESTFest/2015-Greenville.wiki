@@ -45,7 +45,7 @@ Lighting talk on the difference between protocol semantics and applications sema
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBA</td>
+    <td valign="top">[The API-Application Semantics Gap](http://www.slideshare.net/3scale/the-apiapplication-semantic-gap)</td>
   </tr>
 </table>
 

@@ -19,3 +19,32 @@
     </td>
   <tr>
 </table>
+
+<h3>Proposed Talks</h3>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Transitioning to Hypermedia APIs - For Public Consumption</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">
+       <a href="Five-In-Five">Five-In-Five</a> 
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">A talk on my experience working with our development team as we made the transition from APIs used internally in the Enterprise, to exposing them externally for 3rd party developers.
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">
+   </td>
+  </tr>
+</table>

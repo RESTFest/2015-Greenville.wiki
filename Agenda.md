@@ -249,6 +249,7 @@
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Ronnie-Mitra">Ronnie Mitra</a></li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Court-Brown">Court Brown</a></li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Eric-Oestrich">Eric Oestrich</a></li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Eli-Knebel">Eli Knebel</a></li>
 </ul>
 
 <br />

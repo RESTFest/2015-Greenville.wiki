@@ -48,7 +48,7 @@
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">Showing off my side project, [Worfcam](https://worfcam.com)</td>
+    <td valign="top">Showing off my side project, <a href="https://worfcam.com">Worfcam</a></td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>

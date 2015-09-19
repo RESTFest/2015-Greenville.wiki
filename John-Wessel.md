@@ -67,6 +67,6 @@ You go to a conference and hear about a cool new technology, or a cool feature o
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBA</td>
+    <td valign="top">[Kitematic Postgres PDFs](https://github.com/wesseljt/presentations/raw/master/Try%20Something%20New-%20Kitematic%20-Docker-%20-%20Postgres.pdf)</td>
   </tr>
 </table>

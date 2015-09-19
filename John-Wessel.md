@@ -56,7 +56,7 @@ You have a nice shiny RESTful API providing data for your consumption. Now what 
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-You go to a conference and hear about a cool new technology, or a cool feature of an old technology. Then you try to install this technology... after hours of updating dependancies, googling how to articles, and pulling your hair out, you give up. Kitematic and Docker help with that.        
+You go to a conference and hear about a cool new technology, or a cool feature of an old technology. Then you try to install this technology... after hours of updating dependancies, googling how to articles, and pulling your hair out, you give up. Kitematic and Docker help with that. In this particular talk I will walk through installing postgres.       
       </p>
     </td>
   </tr>

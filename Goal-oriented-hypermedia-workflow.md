@@ -5,7 +5,35 @@ Sample use cases
 * Attending an event
 * Purchasing a house
 
-# Whiteboard
+## Why Care? Why do we need this? What is different?
+
+* Not top-down workflow
+* Clients focus on the goal rather than the rel
+* Additional workflows can be discovered as part of an existing workflow
+* Allows work to be highly distributed across many systems
+* Can model complex business processes across multiple vendors
+* Does not require third party systems to be coordinated
+* Can build on existing standards
+* Client is in control
+
+## How does it work? (needs to be prettier)
+
+* Client sends a context to a Context Controller to express the goal it wants to perform. The context contains the goal description and related data.
+* Context Controller creates a context resource.
+* Context is sent to the Workflow Controller which determines if pre-requisite information is there.
+* If so, it returns an Activity containing a list of possible steps to the client, some of which are required and all off which may be performed in parallel.
+* If not, it returns an Activity which contains steps for completing the information
+* Each step has a reference to a task or workflow. It also contains a callback to the Context Controller to say that the step has completed.
+* There is a also a done callback to the Workflow Controller for when the Activity is completed
+Each step completion callback request must contain a new nested Context with data from the completion of the step.
+* The Context Controller persists the nested Context. 
+* It then creates a new version of the current goal Context, which it updates with a link to the nested Context.
+* Once the done callback is invoked, the Workflow Controller checks to see if the Activity has truly been completed (by looking at the goal Context) 
+* If the Activity has not been completed, it will return a new Activity with the remaining steps that need to be completed. 
+* If the activity has been completed, then it will return a new Activity containing the next of set of steps in the Workflow.
+
+
+## Whiteboard
 
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%201.jpg)
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%202.jpg)

@@ -17,7 +17,7 @@ Sample use cases
 * Client is in control
 
 ## How does it work? (needs to be prettier / and need to describe actors)
-![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%204.jpg)
+![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%204.png)
 
 * Client sends a context to a Context Controller to express the goal it wants to perform. The context contains the goal description and related data.
 * Context Controller creates a context resource.

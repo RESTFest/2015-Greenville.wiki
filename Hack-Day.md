@@ -103,3 +103,8 @@ Written in JavaScript using gridster and express.
 1. BitBucket Page: <https://bitbucket.org/restfestviz/restfest-dashboard>
 
 submitted by [Viz Pittsburgh](http://www.gdviz.com/)
+
+##### [[Goal Oriented Hypermedia clients]]
+Hypermedia clients which focus on the goal over the REL.
+
+[Wiki page] (https://github.com/RESTFest/2015-Greenville/wiki/Goal-oriented-hypermedia-workflow)

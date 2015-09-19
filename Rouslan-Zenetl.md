@@ -32,6 +32,6 @@ LinkRest demo. <a href=""https://github.com/rzen/link-rest-cms-demo">ExtJS-based
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBA</td>
+    <td valign="top">N/A</td>
   </tr>
 </table>

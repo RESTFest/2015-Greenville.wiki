@@ -189,6 +189,7 @@
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/James-Higginbotham">James Higginbotham</a></li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Michael-Ottoson">Michael Ottoson</a></li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Dave-Goldberg">Dave Goldberg</a></li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Dilip-Krishnan">Dilip Krishnan</a></li>
 
 </ul>
 </td>

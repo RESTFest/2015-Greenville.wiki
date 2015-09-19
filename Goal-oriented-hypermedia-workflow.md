@@ -35,9 +35,9 @@ Each step completion callback request must contain a new nested Context with dat
 
 ## Whiteboard
 
-![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%201.jpg)
-![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%202.jpg)
-![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%203.jpg)
+![](https://raw.githubusercontent.com/restfest/2015-Greenville/master/images/Goal%20driven%20hypermedia%201.jpg)
+![](https://raw.githubusercontent.com/restfest/2015-Greenville/master/images/Goal%20driven%20hypermedia%202.jpg)
+![](https://raw.githubusercontent.com/restfest/2015-Greenville/master/images/Goal%20driven%20hypermedia%203.jpg)
 
 ## Candidate domain model
 

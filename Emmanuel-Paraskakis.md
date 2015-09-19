@@ -12,5 +12,4 @@ I also organize [API Craft San Francisco](http://www.meetup.com/api-craft-san-fr
 Schemas are powerful, but if you have ever tried to write one you probably felt it is more pain than it needs to be. And not just for writing. Reading a schema is no fun either.
 MSON is a Markdown syntax for describing data structures, independently of how they might be serialized.
 
-<script async class="speakerdeck-embed" data-id="9f4b40c1374f419c801b05d7ccad94c0" data-ratio="1.33333333333333" src="//speakerdeck.com/assets/embed.js"></script>
 [Slide Deck](https://speakerdeck.com/paraskakis/mson-5-in-5-restfest-2015)

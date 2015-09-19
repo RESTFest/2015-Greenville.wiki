@@ -1,4 +1,4 @@
-A system which allows clients to express a goal and the server helps them to achieve it. This differs from traditional clients in which the server(s) generally do not have the context of what the client is trying to do.
+A system for which enables hypermedia clients to express a goal which the server helps them to achieve. This differs from traditional clients in which the server(s) generally do not have the context of what the client is trying to do.
 
 Sample use cases
 

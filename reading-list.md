@@ -2,7 +2,7 @@
 
 We started sharing books and other readings with each other during the Friday sessions. So here's a place for you to add all the books, blogs, papers, etc. that you've found interesting.
 
- * [SystemAntics](http://generalsystemantics.com/systemantics.htm)
+ * [SystemAntics](http://generalsystemantics.com/systemantics.htm) by John Gall
  * [In Search of Certainty, Mark Burgess](http://markburgess.org/certainty.html)
  * [Notes on Synthesis of Form]()
  * [Intertwingled, Peter Morville]()

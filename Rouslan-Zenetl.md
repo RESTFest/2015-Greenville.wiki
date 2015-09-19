@@ -12,7 +12,7 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-
+LinkRest demo. <a href=""https://github.com/rzen/link-rest-cms-demo">ExtJS-based</a>. <a href="https://github.com/andrus/link-rest-cms-demo">Pure</a>.
       </p>
     </td>
   </tr>

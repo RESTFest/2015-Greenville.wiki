@@ -278,6 +278,7 @@
 <div>
   <ul>
     <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Tom-Long">Tom Long</a></li>
+    <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Bonnie-Mattson">Bonnie Mattson</a></li>
   </ul>
 </div>
 </td>

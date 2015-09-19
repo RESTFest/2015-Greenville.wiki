@@ -104,7 +104,7 @@ Written in JavaScript using gridster and express.
 
 submitted by [Viz Pittsburgh](http://www.gdviz.com/)
 
-##### [[Goal oriented hypermedia workflow]]
+##### Goal oriented hypermedia workflow
 Enabling hypermedia clients to focus on the goal over the REL.
 
 [Wiki page] (https://github.com/RESTFest/2015-Greenville/wiki/Goal-oriented-hypermedia-workflow)

@@ -187,8 +187,7 @@
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Arnaud-Lauret">Arnaud Lauret</a></li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Erik-Azar">Erik Azar</a></li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Steven-Willmott">Steven Willmott</a></li>
-<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/James-Higginbotham">James Higginbotham</a><li>Jakub Nesetril</li>
-</li>
+<li><a href="https://github.com/RESTFest/2015-Greenville/wiki/James-Higginbotham">James Higginbotham</a></li>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Michael-Ottoson">Michael Ottoson</a></li>
 
 </ul>
@@ -207,6 +206,7 @@
 <ul>
 <li><a href="https://github.com/RESTFest/2015-Greenville/wiki/Emmanuel-Paraskakis">Emmanuel Paraskakis</a></li>
 <li>Ed Moore</li>
+<li>Jakub Nesetril</li>
 <li>Chris Reising</li>
 <li>Josh Johnson</li>
 <li>James Snell</li>

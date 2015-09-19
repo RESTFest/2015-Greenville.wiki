@@ -1,6 +1,6 @@
 REST Best 2015 is a collaborative eBook whose goal is to combine the learning, sharing, and fun of REST Fest 2015 to share with the API community. 
 
-Like the Five-in-Five talks, the goal is to have everyone contribute at least one insight, conversation, example, or question that you think that someone who missed the conference would want to know. We will then publish to LeanPub, generate an eBook, and share it for free to the API community. [James Higginbotham](https://github.com/RESTFest/2015-Greenville/wiki/James-Higginbotham) will do the job of assembling the content together, but others that are interested in helping let us know. 
+Like the Five-in-Five talks, the goal is to have everyone contribute at least one insight, conversation, example, or question that you think that someone who missed the conference would want to know. We will then publish to LeanPub, generate an eBook, and share it for free to the API community. [James Higginbotham](https://github.com/RESTFest/2015-Greenville/wiki/James-Higginbotham) will do the job of assembling the content together, but others that are interested in helping let him know. 
 
 Don't feel qualified? You are. 
 

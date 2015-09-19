@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="" />
+     <img src="https://avatars1.githubusercontent.com/u/63260?v=3&s=460" />
     </td>
     <td valign="top">
       <p>Bonnie Mattson is a Software Engineer at <a href="http://context.io/" title="context.io ">Context.io</a> A RESTFul API that sits on top of IMAP

@@ -33,7 +33,7 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-        <a href="http://context.io/" title="context.io ">Context.io</a> is a Restful API that sits on top of the IMAP protocal. In this talk, I will discuss the problems we have faced and ideas we have to solve them.  Problems include dealing with a legacy monolith, integrating with inconsitant imap implemetaions, representing data accuratly while having no control of state, and bikeshedding over the next version. 
+        <a href="http://context.io/" title="context.io ">Context.io</a> is a Restful API that sits on top of the IMAP protocal. In this talk, I will discuss the problems we have faced and ideas we have to solve them.  Problems include dealing with a legacy monolith, integrating with inconsistant imap servers, representing data accuratly while having no control of state, and designing over the next version. 
     </td>
   </tr>
   <tr>
@@ -43,7 +43,7 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBA</td>
+    <td valign="top"><a href="http://www.slideshare.net/secret/qf66MTykxjCKwx"> Slideshare </a></td>
   </tr>
 </table>
 
@@ -72,6 +72,6 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBA</td>
+    <td valign="top"></td>
   </tr>
 </table>

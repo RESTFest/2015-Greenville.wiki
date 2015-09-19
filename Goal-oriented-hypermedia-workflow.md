@@ -17,6 +17,8 @@ Sample use cases
 * Client is in control
 
 ## How does it work? 
+
+### Part I - Stating the initial goal
 ![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%204.png)
 
 1 - Client sends a context to a Context Controller to express the goal it wants to perform. The context contains the goal description and related data.
@@ -35,6 +37,8 @@ Each step completion callback request must contain a new nested Context with dat
 * If the Activity has not been completed, it will return a new Activity with the remaining steps that need to be completed. 
 * If the activity has been completed, then it will return a new Activity containing the next of set of steps in the Workflow.
 
+### Part II - Completing the activity and moving on
+![](https://raw.githubusercontent.com/glennblock/2015-Greenville/master/images/Goal%20driven%20hypermedia%205.png)
 
 ## Whiteboard
 

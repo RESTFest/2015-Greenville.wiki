@@ -44,7 +44,7 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">
+    <td valign="top"><a href="http://bit.ly/hypermediacontrols">Hypermedia Controls slides</a>
    </td>
   </tr>
 </table>

@@ -19,7 +19,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Bayes' Theorem | Explained like you are 5 [or 10].</th>
+    <th valign="top" align="left">Bayes' Theorem | I did not present this one, maybe another time.</th>
   </tr>
   <tr>
     <th valign="top">Level</th>

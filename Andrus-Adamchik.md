@@ -22,6 +22,6 @@ REST data services. The technology emerged from practical needs when building do
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"><a href="http://www.slideshare.net/andrus_a/linkrest-5in5-presentation-at-rest-fest-2015">http://www.slideshare.net/andrus_a/linkrest-5in5-presentation-at-rest-fest-2015</a></td>
+    <td valign="top"><a href="http://www.objectstyle.com/f/events/RESTFest2015/">http://www.objectstyle.com/f/events/RESTFest2015/</a></td>
   </tr>
 </table>

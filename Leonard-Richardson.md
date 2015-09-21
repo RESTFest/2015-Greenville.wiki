@@ -30,7 +30,7 @@ Some miscellaneous tools for your consideration.
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">
+    <td valign="top"><a href="http://www.crummy.com/writing/speaking/2015-RESTFest/Some%20Tools%20That%20Come%20To%20Mind.pptx">at crummy.com</a>
    </td>
   </tr>
 </table>
@@ -56,7 +56,7 @@ Thoughts on the "Richardson Maturity Model".
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">
+    <td valign="top"><A href="http://www.crummy.com/writing/speaking/2015-RESTFest/What%20Have%20I%20Done%3f%3f%3f.odp">at crummy.com</a>
     </td>
   </tr>
   <tr>
@@ -92,7 +92,7 @@ The story of my attempt to make it easy to check out ebooks from a public librar
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">
+    <td valign="top"><a href="http://www.crummy.com/writing/speaking/2015-RESTFest/The%20Enterprise%20Media%20Distribution%20Platform%20At%20The%20End%20Of%20This%20Book.odp">at crummy.com</a>
    </td>
   </tr>
 </table>

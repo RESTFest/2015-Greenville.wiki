@@ -27,4 +27,4 @@ It gives me: ssh keys, gpg keys, onetime passwords, building entry.
 
 I love it!
 
-> [gpg](http://files.thovel.net/D928939B_gpg.asc), [php](https://s3-eu-west-1.amazonaws.com/files.thovel.net/FD0ED1EA_ssh.key)
+> [gpg](http://files.thovel.net/D928939B_gpg.asc), [ssh](https://s3-eu-west-1.amazonaws.com/files.thovel.net/FD0ED1EA_ssh.key)

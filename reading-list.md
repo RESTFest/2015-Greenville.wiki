@@ -28,6 +28,7 @@ We started sharing books and other readings with each other during the Friday se
  * [RESTful Web APIs, Richardson, Amundsen](http://shop.oreilly.com/product/0636920028468.do)
  * [Dreaming in Code: Two Dozen Programmers, Three Years, 4,732 Bugs, and One Quest for Transcendent Software](http://www.amazon.com/Dreaming-Code-Programmers-Transcendent-Software/dp/1400082471)
  * [The Design of Everyday Things](http://mitpress.mit.edu/books/design-everyday-things)
+ * [Understanding Context](http://shop.oreilly.com/product/0636920024651.do)
  
 ## Articles
  * [Hypertext as a Agent of Change](http://aworkinglibrary.com/writing/hypertext-as-an-agent-of-change/)

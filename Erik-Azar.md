@@ -13,8 +13,6 @@
         <li><a href="http://erikazar.com/">erikazar.com</a></li>
         <li><a href="https://medium.com/@eazar">blog</a></li>
         <li><a href="http://github.com/azare">github.com/azare</a></li>
-        <li><a href="tel:+14259492988">+1.425.949.2988</a></li>
-        <li><a href="mailto:erik.azar-AT-gmail-DOT-COM">erik.azar-AT-gmail-DOT-com</a></li>
       </ul>    
     </td>
   <tr>
